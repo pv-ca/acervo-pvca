@@ -39539,63 +39539,6 @@
     "original_languages": ["fr"]
   },
   {
-    "id": "PVCA-000674",
-    "slug": "nights-of-cabiria-1957",
-    "title": "Nights of Cabiria",
-    "year": 1957,
-    "copies": [
-      {
-        "id": "pvca-000674-archive",
-        "resolution": "1080p",
-        "size_gib": 27.272658883593976,
-        "format": "MKV",
-        "audio_languages": ["it"],
-        "subtitle_languages": ["pt-BR", "en", "ru"]
-      }
-    ],
-    "catalog_copy_id": "pvca-000674-archive",
-    "poster": "/posters/tmdb-19426-lcKOSCzyzDMsrj7lNMtEl1YcXFG.jpg",
-    "external_links": [
-      {
-        "provider": "internet_archive",
-        "url": "https://archive.org/details/nights-of-cabiria-1957-1080p",
-        "copy_id": "pvca-000674-archive"
-      }
-    ],
-    "selections": ["Anos 1950", "Cinema italiano"],
-    "tmdb_id": 19426,
-    "added_at": "2026-11-08",
-    "original_title": "Le notti di Cabiria",
-    "release_date": "1957-10-03",
-    "runtime_minutes": 118,
-    "imdb_id": "tt0050783",
-    "translations": {
-      "pt-BR": {
-        "title": "Noites de Cabíria",
-        "synopsis": "Cabiria é uma prostituta baixinha e elétrica que vaga pelas ruas de Roma procurando o verdadeiro amor. Após ter tentado tudo, inclusive ajuda divina, ela acha seu pretendente dos sonhos no local e hora mais inapropriados. Mas, seria ele tão perfeito assim?"
-      },
-      "en": {
-        "title": "Nights of Cabiria",
-        "synopsis": "Rome, 1957. A woman, Cabiria, is robbed and left to drown by her boyfriend, Giorgio. Rescued, she resumes her life and tries her best to find happiness in a cynical world. Even when she thinks her struggles are over and she has found happiness and contentment, things may not be what they seem."
-      }
-    },
-    "synopsis": "Cabiria é uma prostituta baixinha e elétrica que vaga pelas ruas de Roma procurando o verdadeiro amor. Após ter tentado tudo, inclusive ajuda divina, ela acha seu pretendente dos sonhos no local e hora mais inapropriados. Mas, seria ele tão perfeito assim?",
-    "localized_metadata": {
-      "pt-BR": {
-        "countries": ["Itália", "França"],
-        "genres": ["Drama", "Comédia"]
-      },
-      "en": {
-        "countries": ["Italy", "France"],
-        "genres": ["Drama", "Comedy"]
-      }
-    },
-    "directors": ["Federico Fellini"],
-    "countries": ["Itália", "França"],
-    "genres": ["Drama", "Comédia"],
-    "original_languages": ["it"]
-  },
-  {
     "id": "PVCA-000675",
     "slug": "october-sky-1999",
     "title": "October Sky",
