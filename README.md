@@ -33,7 +33,7 @@ Mais detalhes na documentação:
 
 Metadados e pôsteres vêm do [TMDB](https://www.themoviedb.org/), quando disponíveis. Este projeto usa a API do TMDB, mas não é endossado nem certificado pelo TMDB.
 
-A licença do código ainda não foi definida.
+O código está sob a [licença MIT](LICENSE). Ela não cobre os pôsteres e outras imagens de filmes (como em `public/posters/` e `assets/poster-sources/`) nem os metadados do TMDB, que pertencem aos respectivos titulares de direitos.
 
 ## Outros perfis
 
@@ -75,7 +75,7 @@ More details in the documentation:
 
 Metadata and posters come from [TMDB](https://www.themoviedb.org/) when available. This product uses the TMDB API but is not endorsed or certified by TMDB.
 
-A license for the code has not yet been chosen.
+The code is under the [MIT License](LICENSE). It does not cover posters and other film artwork (for example in `public/posters/` and `assets/poster-sources/`) or TMDB metadata, which belong to their respective rights holders.
 
 ## Other profiles
 
