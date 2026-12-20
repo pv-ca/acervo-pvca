@@ -218,7 +218,8 @@ export const en = {
   "Como reunir os filmes": "How to group films",
   "Escolher os filmes": "Choose films",
   "Legendas em Português (Brasil)": "Brazilian Portuguese subtitles",
-  "Cópia selecionada em 2160p": "Selected copy in 2160p",
+  "Cópia selecionada em 4K (mais de 1080 linhas)":
+    "Selected copy in 4K (more than 1080 lines)",
   "Filmes desta seleção": "Films in this selection",
   "Salvar seleção": "Save selection",
   "Remover seleção": "Remove selection",

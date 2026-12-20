@@ -115,21 +115,10 @@ const drive = {
     return response.ok && !new URL(response.url).host.startsWith("accounts.");
   },
 };
-// Source class from the encoded raster; cropped widescreen keeps its class through the width.
-export function resolutionClass(video) {
-  const { width, height } = video;
+// Real lines and scan of the encoded raster, as the Archive identifier and envio name the file.
+export function resolutionLabel(video) {
   const scan = ["tt", "bb", "tb", "bt"].includes(video.field_order) ? "i" : "p";
-  const lines =
-    width >= 3000 || height >= 1700
-      ? 2160
-      : width >= 1500 || height >= 900
-        ? 1080
-        : width >= 1000 || height >= 650
-          ? 720
-          : height > 480
-            ? 576
-            : 480;
-  return lines + scan;
+  return video.height + scan;
 }
 
 async function receiptFor(root, source, options) {
@@ -229,7 +218,7 @@ async function receiptFor(root, source, options) {
               status: "AVAILABLE",
               url,
               resolution: {
-                declared_class: video ? resolutionClass(video) : null,
+                declared_class: video ? resolutionLabel(video) : null,
               },
             },
           },

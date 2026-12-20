@@ -1,6 +1,7 @@
 import type { CatalogPreviewFilm } from "./catalog-preview";
 import { catalog } from "./catalog";
 import { catalogCopy, hasPtBr } from "../lib/catalog";
+import { isUhd } from "../../scripts/lib/catalog.mjs";
 import { editorial } from "./editorial";
 import {
   validateEditorial,
@@ -16,7 +17,7 @@ export const selections = editorial.selections.map((selection) => ({
       : catalog.filter((film) => {
           if (selection.rule === "pt-br") return hasPtBr(film);
           if (selection.rule === "4k")
-            return catalogCopy(film)?.resolution === "2160p";
+            return isUhd(catalogCopy(film)?.resolution);
           return false;
         }),
 }));

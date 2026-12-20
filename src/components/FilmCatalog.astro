@@ -163,7 +163,7 @@ const { lang, t } = getI18n(Astro.url);
     }
 
     if (activeFilter === "4k") {
-      return card.dataset.resolution === "2160p";
+      return card.dataset.uhd === "true";
     }
 
     return true;

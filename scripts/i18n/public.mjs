@@ -222,8 +222,8 @@ export const en = {
   "Também aparece em": "Also in",
   "filmes catalogados": "cataloged films",
   "com legendas em português": "with Portuguese subtitles",
-  "em 2160p": "in 2160p",
-  "em 1080p": "in 1080p",
+  "em 4K": "in 4K",
+  "em Full HD": "in Full HD",
   "seleções com filmes": "selections with films",
   "tamanho total do acervo": "total collection size",
   "Agrupamentos pessoais. Alguns são bem definidos, outros só refletem o que estou vendo, revisando ou pensando no momento.":

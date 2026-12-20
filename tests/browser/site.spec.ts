@@ -1,10 +1,21 @@
 import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import { readFileSync } from "node:fs";
+import { isFullHd, isUhd } from "../../scripts/lib/catalog.mjs";
 const catalog = JSON.parse(readFileSync("data/public/catalog.json", "utf8"));
 const editorial = JSON.parse(
   readFileSync("data/public/editorial.json", "utf8")
 );
+const selectedResolution = (film: {
+  copies: { id: string; resolution: string }[];
+  catalog_copy_id: string;
+}) => film.copies.find((copy) => copy.id === film.catalog_copy_id)?.resolution;
+const uhdFilms: number = catalog.filter((film: never) =>
+  isUhd(selectedResolution(film))
+).length;
+const fullHdFilms: number = catalog.filter((film: never) =>
+  isFullHd(selectedResolution(film))
+).length;
 const slug: string = catalog[0].slug;
 const selection: string = editorial.homeSelectionIds[0];
 const routes = [
@@ -79,7 +90,7 @@ test("catalog search, both filters, sort, grid/list and counts", async ({
   ).toBeGreaterThan(0);
   for (const [filter, key, value] of [
     ["ptbr", "ptbr", "true"],
-    ["4k", "resolution", "2160p"],
+    ["4k", "uhd", "true"],
   ]) {
     await page.locator("#filmSearch").fill("");
     await page.locator(`[data-filter="${filter}"]`).click();
@@ -96,6 +107,8 @@ test("catalog search, both filters, sort, grid/list and counts", async ({
     await expect(page.locator("#resultCount")).toHaveText(
       `${count} ${count === 1 ? "filme" : "filmes"}`
     );
+    // The filter shows exactly the films the shared rule calls 4K, no more.
+    if (filter === "4k") expect(count).toBe(uhdFilms);
   }
   expect(await page.evaluate(() => Reflect.get(window, "catalogChanges"))).toBe(
     0
@@ -120,6 +133,18 @@ test("catalog search, both filters, sort, grid/list and counts", async ({
   await expect(page.locator("#resultCount")).toHaveText("0 filmes");
   await expect(page.locator("#emptyCatalog")).toBeVisible();
 });
+test("4K selection and home stats follow the shared resolution rule", async ({
+  page,
+}) => {
+  await page.goto("selecoes/4k/");
+  await expect(page.locator(".film-card")).toHaveCount(uhdFilms);
+  await page.goto("");
+  const stat = (label: string) =>
+    page.locator(".collection-stats div", { hasText: label }).locator("dd");
+  await expect(stat("em 4K")).toHaveText(String(uhdFilms));
+  await expect(stat("em Full HD")).toHaveText(String(fullHdFilms));
+});
+
 test("manual locale switching preserves equivalent path, query and fragment", async ({
   page,
 }) => {

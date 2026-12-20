@@ -4,6 +4,7 @@ const { lang, t } = getI18n(Astro.url);
 
 import { catalog } from "../data/catalog";
 import { catalogCopy, hasPtBr } from "../lib/catalog";
+import { isFullHd, isUhd } from "../../scripts/lib/catalog.mjs";
 import { selections } from "../data/selections";
 const copies = catalog.flatMap((film) => film.copies ?? []);
 const hasCompleteSizes =
@@ -24,12 +25,12 @@ const stats = [
   [catalog.length, t("filmes catalogados")],
   [catalog.filter(hasPtBr).length, t("com legendas em português")],
   [
-    catalog.filter((film) => catalogCopy(film)?.resolution === "2160p").length,
-    t("em 2160p"),
+    catalog.filter((film) => isUhd(catalogCopy(film)?.resolution)).length,
+    t("em 4K"),
   ],
   [
-    catalog.filter((film) => catalogCopy(film)?.resolution === "1080p").length,
-    t("em 1080p"),
+    catalog.filter((film) => isFullHd(catalogCopy(film)?.resolution)).length,
+    t("em Full HD"),
   ],
   [
     selections.filter((selection) => selection.films.length).length,

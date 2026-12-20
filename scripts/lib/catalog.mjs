@@ -65,6 +65,18 @@ export function checkSchema(value, rule, path, errors) {
   }
 }
 
+// Lines of a copy: "1608p", "1080i", or an old "1920×1080". scripts/site_check.py repeats this.
+export const resolutionLines = (resolution) => {
+  const match = /^(?:(\d+)[pi]|\d+×(\d+))$/.exec(resolution ?? "");
+  return match ? Number(match[1] ?? match[2]) : 0;
+};
+// More than 1080 lines only comes from a 4K source, cropped widescreen (3840×1608) included.
+export const isUhd = (resolution) => resolutionLines(resolution) > 1080;
+export const isFullHd = (resolution) => {
+  const lines = resolutionLines(resolution);
+  return lines > 720 && lines <= 1080;
+};
+
 // The one pt-BR subtitle rule; scripts/site_check.py repeats this list.
 export const isPtBr = (language) =>
   ["pt-BR", "Português (Brasil)"].includes(language);

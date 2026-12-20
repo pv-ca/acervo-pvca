@@ -4,7 +4,7 @@ import os
 import tempfile
 import unittest
 from pathlib import Path
-from site_check import Page, metadata_errors, validate
+from site_check import Page, metadata_errors, resolution_lines, validate
 
 
 class SiteTests(unittest.TestCase):
@@ -23,6 +23,12 @@ class SiteTests(unittest.TestCase):
         for broken in [html.replace('https://example.org', ''), html.replace('rel="canonical"', 'rel="other"'), html.replace('canonical" href="https://example.org/acervo-pvca/en/', 'canonical" href="https://example.org/acervo-pvca/')]:
             self.assertTrue(metadata_errors(self.parse(broken), route, pages, site, base))
         self.assertTrue(metadata_errors(self.parse(html), route, {route: None}, site, base))
+
+    def test_resolution_lines_match_the_site_rule(self):
+        # The 4K selection counts more than 1080 lines, cropped UHD included.
+        for value, lines in [('2160p', 2160), ('1608p', 1608), ('1080i', 1080), ('3600×2160', 2160),
+                             ('720×576', 576), ('×1608', 0), ('foo×2160', 0), ('', 0), (None, 0)]:
+            self.assertEqual(resolution_lines(value), lines, value)
 
     def test_empty_catalog_is_an_error(self):
         # No fallback list may stand in for a missing catalog.

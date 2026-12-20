@@ -113,6 +113,12 @@ def metadata_errors(page, route, pages, site, prefix):
     return errors
 
 
+def resolution_lines(value):
+    """Same rule as resolutionLines in scripts/lib/catalog.mjs."""
+    match = re.fullmatch(r'(\d+)[pi]|\d+×(\d+)', value or '')
+    return int(match.group(1) or match.group(2)) if match else 0
+
+
 def validate(root, base, site):
     prefix = base.rstrip('/')
     pages = {}
@@ -182,7 +188,7 @@ def validate(root, base, site):
             return any(r['slug'] in selection['filmSlugs'] for r in records)
         for record in records:
             copy = next(c for c in record['copies'] if c['id'] == record['catalog_copy_id'])
-            if selection['rule'] == '4k' and copy['resolution'] == '2160p':
+            if selection['rule'] == '4k' and resolution_lines(copy['resolution']) > 1080:
                 return True
             if selection['rule'] == 'pt-br' and any(v in ['pt-BR', 'Português (Brasil)'] for v in copy.get('subtitle_languages', [])):
                 return True

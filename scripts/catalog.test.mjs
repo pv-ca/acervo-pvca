@@ -18,6 +18,9 @@ import {
   toRuntimeFilm,
   mergeCatalog,
   isPtBr,
+  isUhd,
+  isFullHd,
+  resolutionLines,
 } from "./lib/catalog.mjs";
 import { languagePath, routePath } from "./i18n/public.mjs";
 
@@ -100,6 +103,19 @@ test("language navigation preserves the GitHub Pages base without duplicating it
 test("one exact pt-BR subtitle rule for the site, the database and the check", () => {
   for (const value of ["pt-BR", "Português (Brasil)"]) assert.ok(isPtBr(value));
   for (const value of ["pt-br", "pt", "pt-PT", "en"]) assert.ok(!isPtBr(value));
+});
+test("4K and Full HD go by real lines, cropped widescreen included", () => {
+  for (const value of ["2160p", "1608p", "1392p", "2160i"])
+    assert.ok(isUhd(value));
+  for (const value of ["1080p", "1080i", "1920×1080", "", undefined])
+    assert.ok(!isUhd(value));
+  for (const value of ["1080p", "1038p", "804p", "1920×1080"])
+    assert.ok(isFullHd(value));
+  for (const value of ["720p", "576i", "1608p", "garbage"])
+    assert.ok(!isFullHd(value));
+  assert.equal(resolutionLines("3600×2160"), 2160);
+  for (const value of ["×1608", "foo×2160", "1608", "p"])
+    assert.equal(resolutionLines(value), 0);
 });
 test("accepts a complete projection and maps the explicitly chosen copy", () => {
   const film = fixture();

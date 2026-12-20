@@ -116,7 +116,7 @@ test("search and filters preserve DOM order; only sort batches node moves", () =
         search: i === 0 ? "Tóquio 1953" : `Film ${i}`,
         year: String(1953 + i),
         ptbr: i === 0 ? "true" : "false",
-        resolution: i === 0 ? "2160p" : "1080p",
+        uhd: i === 0 ? "true" : "false",
       },
     })
   );

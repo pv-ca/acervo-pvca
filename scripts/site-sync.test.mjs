@@ -473,7 +473,7 @@ test("missing cinematic fields remain a private draft when enrichment is unavail
   );
 });
 test("an Archive item becomes a film from public evidence alone; repeats and mismatches change nothing", async () => {
-  const { observeArchive, resolutionClass } =
+  const { observeArchive, resolutionLabel } =
     await import("./lib/archive-observed.mjs");
   const root = environment(),
     bytes = 3 * 2 ** 30;
@@ -565,7 +565,7 @@ test("an Archive item becomes a film from public evidence alone; repeats and mis
   const [film] = allRecords(readDatabase(root));
   assert.deepEqual(
     [film.id, film.slug, film.added_at, film.copies[0].resolution],
-    ["PVCA-000001", "test-film-2000", "2026-10-10", "1080p"]
+    ["PVCA-000001", "test-film-2000", "2026-10-10", "804p"]
   );
   assert.deepEqual([film.title, film.directors], ["Test film", ["Director"]]);
   assert.deepEqual(film.copies[0].audio_languages, ["fr"]);
@@ -672,11 +672,11 @@ test("an Archive item becomes a film from public evidence alone; repeats and mis
     "ALREADY_ON_SITE"
   );
   assert.equal(
-    resolutionClass({ width: 720, height: 480, field_order: "tt" }),
+    resolutionLabel({ width: 720, height: 480, field_order: "tt" }),
     "480i"
   );
-  assert.equal(resolutionClass({ width: 3840, height: 1608 }), "2160p");
-  assert.equal(resolutionClass({ width: 960, height: 720 }), "720p");
+  assert.equal(resolutionLabel({ width: 3840, height: 1608 }), "1608p");
+  assert.equal(resolutionLabel({ width: 960, height: 720 }), "720p");
 });
 test("a Drive film folder becomes a ficha with its link only when the folder opens without signing in", async () => {
   const { observeDrive } = await import("./lib/archive-observed.mjs");
