@@ -17,6 +17,7 @@ import {
   validateCatalog,
   toRuntimeFilm,
   mergeCatalog,
+  isPtBr,
 } from "./lib/catalog.mjs";
 import { languagePath, routePath } from "./i18n/public.mjs";
 
@@ -96,6 +97,10 @@ test("language navigation preserves the GitHub Pages base without duplicating it
   );
 });
 
+test("one exact pt-BR subtitle rule for the site, the database and the check", () => {
+  for (const value of ["pt-BR", "Português (Brasil)"]) assert.ok(isPtBr(value));
+  for (const value of ["pt-br", "pt", "pt-PT", "en"]) assert.ok(!isPtBr(value));
+});
 test("accepts a complete projection and maps the explicitly chosen copy", () => {
   const film = fixture();
   assert.deepEqual(validate([film]), []);
@@ -211,6 +216,9 @@ test("CLI check does not write; rejected imports preserve the existing catalog",
     });
   assert.equal(run("check", input).status, 0);
   assert.equal(readFileSync(target, "utf8"), "[]\n");
+  const empty = run("check");
+  assert.notEqual(empty.status, 0);
+  assert.match(empty.stderr, /Catálogo vazio/);
   assert.equal(run("import", input).status, 0);
   const preserved = readFileSync(target, "utf8");
   assert.equal(run("import", input).status, 1);
@@ -266,10 +274,6 @@ test("a real projection drives static pages without preview films or invented ed
     rule: "manual",
     filmSlugs: ["fixture-2000"],
   });
-  cpSync(
-    new URL("data/public/catalog.preview.json", root),
-    join(site, "data/public/catalog.preview.json")
-  );
   writeFileSync(
     join(site, "data/public/editorial.json"),
     JSON.stringify(editorial)
@@ -384,5 +388,18 @@ test("a real projection drives static pages without preview films or invented ed
   assert.ok(
     deployed.includes('href="/acervo-pvca/en/selecoes/selection-fixture/"')
   );
+
+  // An empty catalog stops the build instead of publishing a site without films.
+  writeFileSync(join(site, "data/public/catalog.json"), "[]");
+  const emptyBuilt = spawnSync(
+    process.execPath,
+    [
+      new URL(`node_modules/astro/${astroPackage.bin.astro}`, root).pathname,
+      "build",
+    ],
+    { cwd: site, encoding: "utf8", timeout: 60000 }
+  );
+  assert.notEqual(emptyBuilt.status, 0);
+  assert.match(emptyBuilt.stdout + emptyBuilt.stderr, /catalog\.json is empty/);
 });
 test.after(() => rmSync(temp, { recursive: true, force: true }));

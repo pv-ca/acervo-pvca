@@ -65,6 +65,10 @@ export function checkSchema(value, rule, path, errors) {
   }
 }
 
+// The one pt-BR subtitle rule; scripts/site_check.py repeats this list.
+export const isPtBr = (language) =>
+  ["pt-BR", "Português (Brasil)"].includes(language);
+
 export function posterExists(publicDir, poster) {
   if (!/^\/posters\/[a-zA-Z0-9/_-]+\.(jpg|jpeg|png|webp|avif)$/.test(poster))
     return false;

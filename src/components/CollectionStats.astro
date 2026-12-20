@@ -2,10 +2,10 @@
 import { getI18n } from "../lib/i18n";
 const { lang, t } = getI18n(Astro.url);
 
-import { catalog as catalogPreview, isPreview } from "../data/catalog";
+import { catalog } from "../data/catalog";
 import { catalogCopy, hasPtBr } from "../lib/catalog";
 import { selections } from "../data/selections";
-const copies = catalogPreview.flatMap((film) => film.copies ?? []);
+const copies = catalog.flatMap((film) => film.copies ?? []);
 const hasCompleteSizes =
   copies.length > 0 &&
   copies.every(
@@ -21,19 +21,14 @@ const formattedTB =
     ? undefined
     : `${new Intl.NumberFormat(lang, { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(totalTB)} TB`;
 const stats = [
+  [catalog.length, t("filmes catalogados")],
+  [catalog.filter(hasPtBr).length, t("com legendas em português")],
   [
-    catalogPreview.length,
-    isPreview ? t("filmes nesta prévia") : t("filmes catalogados"),
-  ],
-  [catalogPreview.filter(hasPtBr).length, t("com legendas em português")],
-  [
-    catalogPreview.filter((film) => catalogCopy(film)?.resolution === "2160p")
-      .length,
+    catalog.filter((film) => catalogCopy(film)?.resolution === "2160p").length,
     t("em 2160p"),
   ],
   [
-    catalogPreview.filter((film) => catalogCopy(film)?.resolution === "1080p")
-      .length,
+    catalog.filter((film) => catalogCopy(film)?.resolution === "1080p").length,
     t("em 1080p"),
   ],
   [
@@ -52,10 +47,3 @@ const stats = [
     </div>
   ))}
 </dl>
-{isPreview && (
-  <p class="data-note">
-    {t(
-      "Contagens dos registros desta prévia, não do acervo completo. Dados ausentes ainda não entram nas contagens técnicas."
-    )}
-  </p>
-)}

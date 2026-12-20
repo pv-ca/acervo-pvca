@@ -1,6 +1,10 @@
 """Small negative fixtures protect the generated-HTML validator itself."""
+import json
+import os
+import tempfile
 import unittest
-from site_check import Page, metadata_errors
+from pathlib import Path
+from site_check import Page, metadata_errors, validate
 
 
 class SiteTests(unittest.TestCase):
@@ -19,6 +23,21 @@ class SiteTests(unittest.TestCase):
         for broken in [html.replace('https://example.org', ''), html.replace('rel="canonical"', 'rel="other"'), html.replace('canonical" href="https://example.org/acervo-pvca/en/', 'canonical" href="https://example.org/acervo-pvca/')]:
             self.assertTrue(metadata_errors(self.parse(broken), route, pages, site, base))
         self.assertTrue(metadata_errors(self.parse(html), route, {route: None}, site, base))
+
+    def test_empty_catalog_is_an_error(self):
+        # No fallback list may stand in for a missing catalog.
+        previous = os.getcwd()
+        with tempfile.TemporaryDirectory() as temp:
+            try:
+                os.chdir(temp)
+                Path('data/public').mkdir(parents=True)
+                Path('data/public/catalog.json').write_text('[]')
+                Path('data/public/editorial.json').write_text(json.dumps({'selections': [], 'showStats': False}))
+                Path('dist').mkdir()
+                errors = validate(Path('dist'), '/acervo-pvca', 'https://example.org')['errors']
+            finally:
+                os.chdir(previous)
+        self.assertIn('data/public/catalog.json is empty', errors)
 
     def test_generic_names_rejected_but_named_roles_allowed(self):
         for tag in ('div', 'span'):

@@ -3,6 +3,7 @@ import type {
   CatalogCopyInfo,
   CatalogExternalLink,
 } from "../data/catalog-preview";
+import { isPtBr } from "../../scripts/lib/catalog.mjs";
 
 export const catalogCopy = (film: CatalogPreviewFilm) =>
   film.copies?.find((copy) => copy.id === film.catalogCopyId);
@@ -14,17 +15,7 @@ export const formatGiB = (value: number, lang = "pt-BR") =>
   }).format(value)} GiB`;
 
 export const hasPtBr = (film: CatalogPreviewFilm) =>
-  Boolean(
-    catalogCopy(film)?.subtitles?.some((language) => {
-      const normalized = language
-        .normalize("NFD")
-        .replace(/\p{Diacritic}/gu, "")
-        .toLocaleLowerCase("pt-BR");
-      return (
-        normalized === "pt-br" || normalized.includes("portugues (brasil)")
-      );
-    })
-  );
+  Boolean(catalogCopy(film)?.subtitles?.some(isPtBr));
 
 /** Count works once by release year, independent of their number of copies. */
 export function filmsByDecade(films: CatalogPreviewFilm[]) {

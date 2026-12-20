@@ -446,6 +446,7 @@ const memberSelections = selections.filter((selection) =>
     display: grid;
     gap: 12px;
   }
+  /* Ivory buttons, shared with the rest of the site (global.css tokens). */
   .archive-action {
     width: 100%;
     display: flex;
@@ -453,21 +454,34 @@ const memberSelections = selections.filter((selection) =>
     justify-content: space-between;
     gap: 16px;
     min-height: 48px;
-    border: 1px solid var(--color-border);
-    border-radius: 3px;
-    padding: 12px;
-    background: var(--color-bg-1);
-    color: var(--color-text-head);
+    border: 0;
+    border-radius: 999px;
+    padding: 12px 18px;
+    background: var(--ivory-fill);
+    color: var(--ivory-ink);
     font-size: 14px;
+    font-weight: 600;
     text-align: left;
+    box-shadow: var(--ivory-raise);
+    transition:
+      transform 160ms cubic-bezier(0.23, 1, 0.32, 1),
+      box-shadow 160ms cubic-bezier(0.23, 1, 0.32, 1);
   }
   @media (hover: hover) and (pointer: fine) {
     .archive-action:hover {
-      border-color: var(--color-text-muted);
+      transform: translateY(-1px);
+      box-shadow: var(--ivory-raise-hover);
     }
   }
   .archive-action:active {
-    border-color: var(--color-text-muted);
+    transform: translateY(1px);
+    box-shadow: var(--ivory-press);
+    transition-duration: 80ms;
+  }
+  @media (prefers-contrast: more) {
+    .archive-action {
+      box-shadow: none;
+    }
   }
   .share-feedback {
     color: var(--color-text-muted);
@@ -488,7 +502,7 @@ const memberSelections = selections.filter((selection) =>
   }
   .archive-action small {
     display: block;
-    color: var(--color-text-muted);
+    color: rgba(16, 15, 15, 0.68);
     margin-top: 4px;
   }
   .archive-action svg {
@@ -546,9 +560,6 @@ const memberSelections = selections.filter((selection) =>
       grid-template-columns: 180px minmax(0, 1fr) 250px;
       column-gap: 24px;
     }
-    .detail-heading h1 {
-      font-size: 44px;
-    }
     .archive-card {
       padding: 20px;
     }
@@ -604,9 +615,6 @@ const memberSelections = selections.filter((selection) =>
       order: 3;
       padding: 24px;
     }
-    .detail-heading h1 {
-      font-size: clamp(36px, 10vw, 44px);
-    }
     .detail-facts {
       font-size: 16px;
       grid-template-columns: 105px minmax(0, 1fr);
@@ -653,38 +661,6 @@ const memberSelections = selections.filter((selection) =>
     letter-spacing: -0.03em;
     color: var(--color-text-head);
     font-variant-numeric: tabular-nums;
-  }
-  /* Ivory buttons, shared with the rest of the site (global.css tokens). */
-  .archive-action {
-    border: 0;
-    border-radius: 999px;
-    padding-inline: 18px;
-    background: var(--ivory-fill);
-    color: var(--ivory-ink);
-    font-weight: 600;
-    box-shadow: var(--ivory-raise);
-    transition:
-      transform 160ms cubic-bezier(0.23, 1, 0.32, 1),
-      box-shadow 160ms cubic-bezier(0.23, 1, 0.32, 1);
-  }
-  .archive-action small {
-    color: rgba(16, 15, 15, 0.68);
-  }
-  @media (hover: hover) and (pointer: fine) {
-    .archive-action:hover {
-      transform: translateY(-1px);
-      box-shadow: var(--ivory-raise-hover);
-    }
-  }
-  .archive-action:active {
-    transform: translateY(1px);
-    box-shadow: var(--ivory-press);
-    transition-duration: 80ms;
-  }
-  @media (prefers-contrast: more) {
-    .archive-action {
-      box-shadow: none;
-    }
   }
   .selection-grid a {
     border-radius: 14px;

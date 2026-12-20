@@ -191,11 +191,8 @@ export const en = {
   Grade: "Grid",
   Lista: "List",
   "Filmes do catálogo": "Films in the catalog",
-  "Prévia de desenvolvimento: pôsteres, resoluções e tamanhos ausentes estão indicados como pendentes.":
-    "Development preview: missing posters, resolutions and file sizes are marked as pending.",
   "Nenhum filme encontrado": "No films found",
   filme: "film",
-  " nesta prévia": " in this preview",
   "Resolução pendente": "Resolution pending",
   "Tamanho pendente": "Size pending",
   "Pôster pendente": "Poster pending",
@@ -223,15 +220,12 @@ export const en = {
     "Copy details have not been imported yet.",
   "Nota do acervo": "Collection note",
   "Também aparece em": "Also in",
-  "filmes nesta prévia": "films in this preview",
   "filmes catalogados": "cataloged films",
   "com legendas em português": "with Portuguese subtitles",
   "em 2160p": "in 2160p",
   "em 1080p": "in 1080p",
   "seleções com filmes": "selections with films",
   "tamanho total do acervo": "total collection size",
-  "Contagens dos registros desta prévia, não do acervo completo. Dados ausentes ainda não entram nas contagens técnicas.":
-    "Counts reflect the preview records, not the entire collection. Missing data is excluded from technical counts.",
   "Agrupamentos pessoais. Alguns são bem definidos, outros só refletem o que estou vendo, revisando ou pensando no momento.":
     "Personal groupings. Some are well defined; others reflect what I am watching, revisiting or thinking about.",
   "Por que este acervo existe e o que exatamente aparece aqui.":
@@ -248,8 +242,6 @@ export const en = {
     "Title, year, director and information about each film. Resolution, file size, format, audio and subtitles describe the copy selected to represent the work.",
   "Seleções pessoais e notas editoriais ajudam a explorar a coleção. Links para Internet Archive ou Google Drive permitem chegar às cópias que escolhi compartilhar.":
     "Personal selections and editorial notes help you explore the collection. Internet Archive and Google Drive links lead to the copies I have chosen to share.",
-  " Nesta prévia, pôsteres e dados ainda não importados permanecem indicados como pendentes.":
-    " In this preview, posters and data not yet imported remain marked as pending.",
   "Cada filme é tratado como uma obra. Diferentes cópias, versões ou edições são variantes dessa mesma obra, com seus próprios metadados técnicos.":
     "Each film is treated as a work. Different copies, versions or editions are variants of that work, with their own technical metadata.",
   "O catálogo apresenta a cópia escolhida para representar cada filme. No filme, você encontra as características da cópia e, quando houver outras versões preservadas, as diferenças entre elas.":

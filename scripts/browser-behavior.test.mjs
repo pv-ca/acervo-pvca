@@ -121,7 +121,6 @@ test("search and filters preserve DOM order; only sort batches node moves", () =
     })
   );
   const catalog = new Element();
-  catalog["data-preview"] = "false";
   catalog.querySelectorAll = () => cards;
   let moves = 0;
   let insertions = 0;

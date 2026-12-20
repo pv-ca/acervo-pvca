@@ -2,7 +2,7 @@
 import { getI18n, assetPath } from "../lib/i18n";
 const { t } = getI18n(Astro.url);
 
-import { isPreview, catalog } from "../data/catalog";
+import { catalog } from "../data/catalog";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
@@ -78,10 +78,6 @@ const networks = [
         </p>
         <p>
           {t("Os links disponíveis levam às cópias que escolhi compartilhar.")}
-          {isPreview &&
-            t(
-              " Nesta prévia, pôsteres e dados ainda não importados permanecem indicados como pendentes."
-            )}
         </p>
       </section>
       <section>

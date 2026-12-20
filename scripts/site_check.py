@@ -172,13 +172,12 @@ def validate(root, base, site):
         if file.is_file() and any(part in ('admin', 'private', '.local-admin') for part in file.relative_to(root).parts):
             errors.append(f'{file.relative_to(root)}: private surface published')
 
-    records = json.loads(Path('data/public/catalog.json').read_text()) or json.loads(Path('data/public/catalog.preview.json').read_text())
+    records = json.loads(Path('data/public/catalog.json').read_text())
+    if not records:
+        errors.append('data/public/catalog.json is empty')
     editorial = json.loads(Path('data/public/editorial.json').read_text())
-    preview = not json.loads(Path('data/public/catalog.json').read_text())
 
     def selection_exists(selection):
-        if preview:
-            return True
         if selection['rule'] == 'manual':
             return any(r['slug'] in selection['filmSlugs'] for r in records)
         for record in records:

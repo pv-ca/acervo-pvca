@@ -10,9 +10,6 @@
   "src/pages/en/filmes/[slug].astro": "7c1b96d1e657a16cb1f6cb5fd2f918e509fc2bee2ebd61cc49baf3f5de4b65ae",
   "src/pages/en/filmes/index.astro": "8f7f336bd6ea7a330eb757fe24b44dbb78255dccbf2e12ac7ecb1323ae8bf40e",
   "src/pages/en/index.astro": "1f374acc74e83e242f9faba1450cc8301587082a165ba19d0284dfa27ea525e1",
-  "src/pages/en/selecoes/[slug].astro": "968e7e58c4bee3ee5af63c05cea8300d19b95eb1b02fe366ffcc654550539c9d",
   "src/pages/en/selecoes/index.astro": "c0c27105bd741989af37518f079ad4bd4ad0ccda831de4da596dae3634573be0",
-  "src/pages/en/sobre.astro": "0e161bab2ecba1d05d52e98807907dc682d0d856ad36cfbf5dfcb5f07bed225b",
-  "src/pages/filmes/index.astro": "a2b30f43d22dfd85cf2a97cb46348446380c331463e2ba2d5f13d3573762407e",
-  "src/pages/selecoes/[slug].astro": "be2ce2bfaf4680b966d1a11e232f93d5c224f5d9e266a5eab1762e554fc4ce76"
+  "src/pages/en/sobre.astro": "0e161bab2ecba1d05d52e98807907dc682d0d856ad36cfbf5dfcb5f07bed225b"
 }

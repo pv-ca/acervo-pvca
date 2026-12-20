@@ -1,5 +1,10 @@
 import { createHash } from "node:crypto";
-import { checkSchema, validateCatalog, validateLink } from "./catalog.mjs";
+import {
+  checkSchema,
+  validateCatalog,
+  validateLink,
+  isPtBr,
+} from "./catalog.mjs";
 
 export const emptyDatabase = () => ({
   version: 1,
@@ -74,7 +79,6 @@ function normalizeFilm(db, record, previous, refs = {}) {
   };
 }
 // pt-BR subtitles always come first; the rest keep their order.
-const isPtBr = (name) => ["pt-BR", "Português (Brasil)"].includes(name);
 const ptBrFirst = (names) => [
   ...names.filter(isPtBr),
   ...names.filter((name) => !isPtBr(name)),

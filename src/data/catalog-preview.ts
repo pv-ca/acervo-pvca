@@ -50,6 +50,3 @@ export interface CatalogPreviewFilm {
     { countries?: string[]; genres?: string[]; original_languages?: string[] }
   >;
 }
-
-import preview from "../../data/public/catalog.preview.json";
-export const catalogPreview = preview as CatalogPreviewFilm[];

@@ -6,7 +6,6 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import Header from "../../components/Header.astro";
 import Footer from "../../components/Footer.astro";
 import Poster from "../../components/Poster.astro";
-import { isPreview } from "../../data/catalog";
 import { selections } from "../../data/selections";
 ---
 
@@ -28,7 +27,7 @@ import { selections } from "../../data/selections";
     </section>
     <section class="wrap selection-list">
       {selections
-        .filter((selection) => isPreview || selection.films.length > 0)
+        .filter((selection) => selection.films.length > 0)
         .map((selection) => (
           <article class="selection-row" id={selection.id}>
             <div class="selection-strip">
@@ -49,7 +48,6 @@ import { selections } from "../../data/selections";
               <p class="count">
                 {selection.films.length}{" "}
                 {t(selection.films.length === 1 ? "filme" : "filmes")}
-                {isPreview ? t(" nesta prévia") : ""}
               </p>
               <a
                 class="selection-link"

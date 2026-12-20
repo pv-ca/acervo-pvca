@@ -34,6 +34,9 @@ try {
   const errors = validateCatalog(incoming, schema, resolve(root, "public"));
   if (errors.length) throw new Error(errors.join("\n"));
   if (command === "check") {
+    // The site refuses to build without films, so an empty catalog never passes.
+    if (!incoming.length)
+      throw new Error("Catálogo vazio: nenhum filme para publicar.");
     if (!inputPath) {
       // Posters uploaded in the admin panel and never used would be published by `git add public/posters`.
       const used = new Set(incoming.map((film) => film.poster));
@@ -47,9 +50,7 @@ try {
         );
     }
     console.log(
-      incoming.length
-        ? `${incoming.length} registro(s) válido(s). Nenhuma alteração feita.`
-        : "Catálogo real vazio. A prévia de desenvolvimento continua ativa."
+      `${incoming.length} registro(s) válido(s). Nenhuma alteração feita.`
     );
   } else {
     if (!incoming.length)
