@@ -35,6 +35,11 @@ const facts = [
     film.originalLanguages!.join(", "),
   ],
 ].filter(Boolean) as [string, string][];
+// GoatCounter counts a click on these links as the event "copia/<provider>/<slug>".
+const clickEvent = (provider: string) => ({
+  "data-goatcounter-click": `copia/${provider.toLowerCase().replace(/ /g, "-")}/${film.slug}`,
+  "data-goatcounter-title": film.title,
+});
 const memberSelections = selections.filter((selection) =>
   selection.films.some((member) => member.slug === film.slug)
 );
@@ -133,7 +138,12 @@ const memberSelections = selections.filter((selection) =>
                 <div class="copy-access-actions">
                   {(copyLinks.get(copy.id) ?? []).map((link) => (
                     <>
-                      <a href={link.url} rel="external" class="archive-action">
+                      <a
+                        href={link.url}
+                        rel="external"
+                        class="archive-action"
+                        {...clickEvent(link.provider)}
+                      >
                         <span>
                           {t("Ver no")} {t(link.provider)}
                         </span>
@@ -159,7 +169,12 @@ const memberSelections = selections.filter((selection) =>
           {remainingLinks.map((link) => {
             const copy = film.copies?.find((copy) => copy.id === link.copyId);
             return (
-              <a href={link.url} rel="external" class="archive-action">
+              <a
+                href={link.url}
+                rel="external"
+                class="archive-action"
+                {...clickEvent(link.provider)}
+              >
                 <span>
                   {t("Ver no")} {t(link.provider)}
                   {copies.length > 1 && copy?.label && (

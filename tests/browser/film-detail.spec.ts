@@ -27,6 +27,18 @@ for (const width of [375, 1440]) {
       "href",
       /^https:\/\/archive\.org\//
     );
+    await expect(copies.nth(1).locator("a.archive-action")).toHaveAttribute(
+      "data-goatcounter-click",
+      "copia/internet-archive/heaven-s-gate-1980"
+    );
+    await expect(copies.nth(1).locator("a.archive-action")).toHaveAttribute(
+      "data-goatcounter-title",
+      "O Portal do Paraíso"
+    );
+    await expect(copies.nth(0).locator("a.archive-action")).toHaveAttribute(
+      "data-goatcounter-click",
+      "copia/google-drive/heaven-s-gate-1980"
+    );
     const geometry = await page.evaluate(() => {
       const heading = document
         .querySelector(".detail-heading")!
