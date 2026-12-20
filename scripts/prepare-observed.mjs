@@ -46,7 +46,12 @@ const converted = convertObserved(source, audit, {
   shareDrive: flags.includes("--share-drive"),
 });
 if (converted.failures.length)
-  throw Error("A conversão contém registros rejeitados; nada foi aplicado.");
+  throw Error(
+    "A conversão contém registros rejeitados; nada foi aplicado.\n" +
+      converted.failures
+        .map((f) => `${f.title}: ${f.reasons.join("; ")}`)
+        .join("\n")
+  );
 const folder = resolve(root, ".local-admin/observed-import");
 mkdirSync(folder, { recursive: true });
 const records = new Array(converted.records.length),

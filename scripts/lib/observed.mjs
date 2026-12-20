@@ -80,10 +80,8 @@ export function convertObserved(input, audit, { shareDrive = false } = {}) {
           status: "AVAILABLE",
           url: copy.source_url,
           size: { bytes: copy.size_bytes },
-          resolution: {
-            declared_class: declared,
-            label: `${videos[0].width}×${videos[0].height}`,
-          },
+          // No width×height fallback: the site and the Archive name a copy by lines and scan.
+          resolution: { declared_class: declared },
           container: { value: format },
           technical: {
             audio_streams: copy.ffprobe.streams

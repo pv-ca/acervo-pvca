@@ -80,6 +80,13 @@ test("refuses copy mismatch, duplicate observations and missing evidence", () =>
   [s, a] = fixture();
   delete a.observations[0].observed_copy.size_bytes;
   assert.throws(() => convertObserved(s, a));
+  [s, a] = fixture();
+  delete s.items[0].copies.drive.resolution;
+  const refused = convertObserved(s, a);
+  assert.equal(refused.records.length, 0);
+  assert.deepEqual(refused.failures[0].reasons, [
+    "Cópia existente sem tamanho ou resolução comprovados.",
+  ]);
 });
 
 test("Drive sharing requires an explicit option", () =>

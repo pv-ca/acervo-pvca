@@ -4134,7 +4134,7 @@
     "copies": [
       {
         "id": "pvca-000072-archive",
-        "resolution": "720×544",
+        "resolution": "544p",
         "size_gib": 2.098957061767578,
         "format": "AVI",
         "audio_languages": [],
@@ -5706,7 +5706,7 @@
     "copies": [
       {
         "id": "pvca-000099-drive",
-        "resolution": "560×416",
+        "resolution": "416p",
         "size_gib": 0.9781706910580397,
         "format": "AVI",
         "audio_languages": [],
@@ -6788,7 +6788,7 @@
     "copies": [
       {
         "id": "pvca-000117-archive",
-        "resolution": "684×464",
+        "resolution": "464p",
         "size_gib": 1.334945515729487,
         "format": "Matroska",
         "audio_languages": ["en"],
@@ -7201,7 +7201,7 @@
     "copies": [
       {
         "id": "pvca-000123-drive",
-        "resolution": "3600×2160",
+        "resolution": "2160p",
         "size_gib": 32.543103942647576,
         "format": "Matroska",
         "audio_languages": ["en"],
@@ -10739,7 +10739,7 @@
     "copies": [
       {
         "id": "pvca-000181-archive",
-        "resolution": "1920×1080",
+        "resolution": "1080i",
         "size_gib": 18.846422309055924,
         "format": "Matroska",
         "audio_languages": ["zh"],
@@ -14157,7 +14157,7 @@
     "copies": [
       {
         "id": "pvca-000236-archive",
-        "resolution": "720×480",
+        "resolution": "480i",
         "size_gib": 4.16935944929719,
         "format": "Matroska",
         "audio_languages": ["fa"],
@@ -14898,7 +14898,7 @@
     "copies": [
       {
         "id": "pvca-000248-archive",
-        "resolution": "384×288",
+        "resolution": "288p",
         "size_gib": 0.6232223520055413,
         "format": "AVI",
         "audio_languages": [],
@@ -17434,7 +17434,7 @@
     "copies": [
       {
         "id": "pvca-000291-archive",
-        "resolution": "528×384",
+        "resolution": "384p",
         "size_gib": 0.05082023423165083,
         "format": "Matroska",
         "audio_languages": [],
@@ -17770,7 +17770,7 @@
     "copies": [
       {
         "id": "pvca-000297-archive",
-        "resolution": "320×240",
+        "resolution": "240p",
         "size_gib": 0.6007878901436925,
         "format": "AVI",
         "audio_languages": [],
@@ -18218,7 +18218,7 @@
     "copies": [
       {
         "id": "pvca-000305-archive",
-        "resolution": "512×384",
+        "resolution": "384p",
         "size_gib": 1.512348411604762,
         "format": "MP4/MOV",
         "audio_languages": ["und"],
@@ -18610,7 +18610,7 @@
     "copies": [
       {
         "id": "pvca-000312-archive",
-        "resolution": "528×400",
+        "resolution": "400p",
         "size_gib": 0.875432969070971,
         "format": "AVI",
         "audio_languages": [],
@@ -20465,7 +20465,7 @@
     "copies": [
       {
         "id": "pvca-000345-drive",
-        "resolution": "1920×1080",
+        "resolution": "1080p",
         "size_gib": 32.16622005775571,
         "format": "Matroska",
         "audio_languages": ["ru", "en"],
@@ -22023,7 +22023,7 @@
     "copies": [
       {
         "id": "pvca-000372-drive",
-        "resolution": "1920×1080",
+        "resolution": "1080p",
         "size_gib": 21.45975442416966,
         "format": "Matroska",
         "audio_languages": ["ru", "en"],
@@ -24715,7 +24715,7 @@
     "copies": [
       {
         "id": "pvca-000420-drive",
-        "resolution": "1440×1080",
+        "resolution": "1080p",
         "size_gib": 7.162781046703458,
         "format": "Matroska",
         "audio_languages": ["en"],
@@ -24779,7 +24779,7 @@
     "copies": [
       {
         "id": "pvca-000421-drive",
-        "resolution": "1920×1080",
+        "resolution": "1080p",
         "size_gib": 30.899296559393406,
         "format": "Matroska",
         "audio_languages": ["en"],
