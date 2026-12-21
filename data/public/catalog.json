@@ -43014,5 +43014,280 @@
     "countries": ["Hong Kong, RAE da China"],
     "genres": ["Drama", "Ação"],
     "original_languages": ["zh"]
+  },
+  {
+    "id": "PVCA-000736",
+    "slug": "re-wind-1988",
+    "title": "Re-Wind",
+    "year": 1988,
+    "copies": [
+      {
+        "id": "pvca-000736-archive",
+        "resolution": "1080p",
+        "size_gib": 15.270715245977044,
+        "format": "MKV",
+        "audio_languages": ["ja", "en"],
+        "subtitle_languages": ["pt-BR", "en"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000736-archive",
+    "poster": "/posters/tmdb-87297-aBBDXPc15Ifw0M0UzVhvdACLEEw.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/re-wind-1988-1080p",
+        "copy_id": "pvca-000736-archive"
+      }
+    ],
+    "selections": [],
+    "tmdb_id": 87297,
+    "added_at": "2026-12-21",
+    "translations": {
+      "pt-BR": {
+        "title": "Anormal: Crueldade Oculta",
+        "synopsis": "Uma investigação sobre uma fita de vídeo que mostra o resultado de um assassinato brutal, cometido com uma câmera equipada com uma faca."
+      },
+      "en": {
+        "title": "Re-Wind",
+        "synopsis": "An investigation into a videotape that shows the results of a brutal murder committed using a knife-equipped camera."
+      }
+    },
+    "synopsis": "Uma investigação sobre uma fita de vídeo que mostra o resultado de um assassinato brutal, cometido com uma câmera equipada com uma faca.",
+    "original_title": "アブノーマル　陰虐",
+    "release_date": "1988-07-05",
+    "runtime_minutes": 65,
+    "imdb_id": "tt0095961",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Japão"],
+        "genres": ["Terror", "Thriller", "Mistério"]
+      },
+      "en": {
+        "countries": ["Japan"],
+        "genres": ["Horror", "Thriller", "Mystery"]
+      }
+    },
+    "directors": ["佐藤寿保"],
+    "countries": ["Japão"],
+    "genres": ["Terror", "Thriller", "Mistério"],
+    "original_languages": ["ja"]
+  },
+  {
+    "id": "PVCA-000737",
+    "slug": "aniki-bobo-1942",
+    "title": "Aniki-Bóbó",
+    "year": 1942,
+    "copies": [
+      {
+        "id": "pvca-000737-archive",
+        "resolution": "1080p",
+        "size_gib": 16.250174245797098,
+        "format": "MKV",
+        "audio_languages": ["pt"],
+        "subtitle_languages": ["pt-BR", "en", "fr", "ja"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000737-archive",
+    "poster": "/posters/tmdb-81210-za2TPdXgU1mMO0NV9bekJok8MLG.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/aniki-bobo-1942-1080p",
+        "copy_id": "pvca-000737-archive"
+      }
+    ],
+    "selections": [],
+    "tmdb_id": 81210,
+    "added_at": "2026-12-21",
+    "original_title": "Aniki-Bóbó",
+    "release_date": "1942-12-18",
+    "runtime_minutes": 72,
+    "imdb_id": "tt0034461",
+    "translations": {
+      "pt-BR": {
+        "title": "Aniki Bóbó",
+        "synopsis": "Dois garotos, o Carlitos (Horácio Silva) e o Eduardinho (Antonio Santos), gostam da mesma garota, a Teresinha (Fernanda Matos). Um é audacioso, brigão, atrevido; o outro é tímido, bom, sossegado. A rivalidade vai se acentuando e, um dia, para agradar à sua apaixonada, Carlitos o Audacioso rouba uma boneca. Teresinha sente-se inclinada para ele até que um dia, numa inocente brincadeira, Eduardinho escorrega por um barranco e cai ao lado de uns carros que passam. Todos pensam que Carlitos o empurrou e todos passam a afastar-se dele, enquanto Eduardinho sofre numa cama de hospital. Carlitos pensa em fugir num barco ancorado no cais de Massarelos, mas tudo se esclarece por intervenção do dono da 'loja das tentações' que tinha visto o acidente e que, no final, tira todas as suspeitas de cima do jovem Carlitos. E os garotos então puderam de novo brincar de polícia e ladrão, ao jogo do Aniki-Bobó."
+      },
+      "en": {
+        "title": "Aniki-Bóbó",
+        "synopsis": "Two schoolboys, Carlitos and Eduardo, fight for the affection of a girl, Teresinha."
+      }
+    },
+    "synopsis": "Dois garotos, o Carlitos (Horácio Silva) e o Eduardinho (Antonio Santos), gostam da mesma garota, a Teresinha (Fernanda Matos). Um é audacioso, brigão, atrevido; o outro é tímido, bom, sossegado. A rivalidade vai se acentuando e, um dia, para agradar à sua apaixonada, Carlitos o Audacioso rouba uma boneca. Teresinha sente-se inclinada para ele até que um dia, numa inocente brincadeira, Eduardinho escorrega por um barranco e cai ao lado de uns carros que passam. Todos pensam que Carlitos o empurrou e todos passam a afastar-se dele, enquanto Eduardinho sofre numa cama de hospital. Carlitos pensa em fugir num barco ancorado no cais de Massarelos, mas tudo se esclarece por intervenção do dono da 'loja das tentações' que tinha visto o acidente e que, no final, tira todas as suspeitas de cima do jovem Carlitos. E os garotos então puderam de novo brincar de polícia e ladrão, ao jogo do Aniki-Bobó.",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Portugal"],
+        "genres": ["Drama", "Família"]
+      },
+      "en": {
+        "countries": ["Portugal"],
+        "genres": ["Drama", "Family"]
+      }
+    },
+    "directors": ["Manoel de Oliveira"],
+    "countries": ["Portugal"],
+    "genres": ["Drama", "Família"],
+    "original_languages": ["pt"]
+  },
+  {
+    "id": "PVCA-000738",
+    "slug": "el-dorado-1966",
+    "title": "El Dorado",
+    "year": 1966,
+    "copies": [
+      {
+        "id": "pvca-000738-archive",
+        "resolution": "1080p",
+        "size_gib": 33.40705613978207,
+        "format": "MKV",
+        "audio_languages": ["en"],
+        "subtitle_languages": [
+          "pt-BR",
+          "en",
+          "zh",
+          "hr",
+          "cs",
+          "da",
+          "nl",
+          "fi",
+          "fr",
+          "de",
+          "it",
+          "ja",
+          "ko",
+          "no",
+          "ro",
+          "sr",
+          "sk",
+          "sl",
+          "es",
+          "sv",
+          "tr"
+        ]
+      }
+    ],
+    "catalog_copy_id": "pvca-000738-archive",
+    "poster": "/posters/tmdb-6644-vGxApRz6ADXJavfjlWp5KTT4KBu.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/el-dorado-1966-1080p",
+        "copy_id": "pvca-000738-archive"
+      }
+    ],
+    "selections": [],
+    "tmdb_id": 6644,
+    "added_at": "2026-12-21",
+    "original_title": "El Dorado",
+    "release_date": "1966-12-17",
+    "runtime_minutes": 126,
+    "imdb_id": "tt0061619",
+    "translations": {
+      "pt-BR": {
+        "title": "El Dorado",
+        "synopsis": "Cole Thornton, um pistoleiro de aluguel, une forças com um velho amigo, o xerife J.P. Harrah. Junto com um lutador e um jogador, eles ajudam um fazendeiro e sua família a lutar contra um fazendeiro rival que está tentando roubar sua água."
+      },
+      "en": {
+        "title": "El Dorado",
+        "synopsis": "Cole Thornton, a gunfighter for hire, joins forces with an old friend, Sheriff J.P. Harrah. Together with a fighter and a gambler, they help a rancher and his family fight a rival rancher that is trying to steal their water."
+      }
+    },
+    "synopsis": "Cole Thornton, um pistoleiro de aluguel, une forças com um velho amigo, o xerife J.P. Harrah. Junto com um lutador e um jogador, eles ajudam um fazendeiro e sua família a lutar contra um fazendeiro rival que está tentando roubar sua água.",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Estados Unidos"],
+        "genres": ["Faroeste", "Drama"]
+      },
+      "en": {
+        "countries": ["United States"],
+        "genres": ["Western", "Drama"]
+      }
+    },
+    "directors": ["Howard Hawks"],
+    "countries": ["Estados Unidos"],
+    "genres": ["Faroeste", "Drama"],
+    "original_languages": ["en"]
+  },
+  {
+    "id": "PVCA-000739",
+    "slug": "gentlemen-prefer-blondes-1953",
+    "title": "Gentlemen Prefer Blondes",
+    "year": 1953,
+    "copies": [
+      {
+        "id": "pvca-000739-archive",
+        "resolution": "1080p",
+        "size_gib": 22.065248269587755,
+        "format": "MKV",
+        "audio_languages": ["en"],
+        "subtitle_languages": [
+          "pt-BR",
+          "en",
+          "bg",
+          "zh",
+          "hr",
+          "cs",
+          "da",
+          "nl",
+          "fi",
+          "fr",
+          "de",
+          "el",
+          "he",
+          "is",
+          "ja",
+          "ko",
+          "no",
+          "pl",
+          "pt-PT",
+          "ru",
+          "es",
+          "sv",
+          "th",
+          "tr"
+        ]
+      }
+    ],
+    "catalog_copy_id": "pvca-000739-archive",
+    "poster": "/posters/tmdb-759-oeWYAdgpAAs7DLixzrAZy1F3Paq.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/gentlemen-prefer-blondes-1953-1080p",
+        "copy_id": "pvca-000739-archive"
+      }
+    ],
+    "selections": ["Anos 1950"],
+    "tmdb_id": 759,
+    "added_at": "2026-12-21",
+    "original_title": "Gentlemen Prefer Blondes",
+    "release_date": "1953-07-15",
+    "runtime_minutes": 91,
+    "imdb_id": "tt0045810",
+    "translations": {
+      "pt-BR": {
+        "title": "Os Homens Preferem as Loiras",
+        "synopsis": "Duas dançarinas, Lorelei e Dorothy, embarcam num cruzeiro rumo a Paris, a convite do noivo de Lorelei, que é um milionário. O pai do noivo contrata um detetive para segui-las e conseguir provas de infidelidade da futura nora. Em consequência, criam-se uma série de confusões em alto-mar."
+      },
+      "en": {
+        "title": "Gentlemen Prefer Blondes",
+        "synopsis": "Lorelei Lee is a beautiful showgirl engaged to be married to the wealthy Gus Esmond, much to the disapproval of Gus' rich father, Esmond Sr., who thinks that Lorelei is just after his money. When Lorelei goes on a cruise accompanied only by her best friend, Dorothy Shaw, Esmond Sr. hires Ernie Malone, a private detective, to follow her and report any questionable behavior that would disqualify her from the marriage."
+      }
+    },
+    "synopsis": "Duas dançarinas, Lorelei e Dorothy, embarcam num cruzeiro rumo a Paris, a convite do noivo de Lorelei, que é um milionário. O pai do noivo contrata um detetive para segui-las e conseguir provas de infidelidade da futura nora. Em consequência, criam-se uma série de confusões em alto-mar.",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Estados Unidos"],
+        "genres": ["Comédia", "Romance"]
+      },
+      "en": {
+        "countries": ["United States"],
+        "genres": ["Comedy", "Romance"]
+      }
+    },
+    "directors": ["Howard Hawks"],
+    "countries": ["Estados Unidos"],
+    "genres": ["Comédia", "Romance"],
+    "original_languages": ["en"]
   }
 ]
