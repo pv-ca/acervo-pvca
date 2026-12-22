@@ -71,11 +71,12 @@ def search_movies(query, year):
 
 def enrich(movie_id, root):
     request, opener = api_requester()
-    pt = request(f'movie/{movie_id}', {'language':'pt-BR', 'append_to_response':'credits,external_ids'})
-    en = request(f'movie/{movie_id}', {'language':'en-US'})
+    pt = request(f'movie/{movie_id}', {'language':'pt-BR', 'append_to_response':'external_ids'})
+    # Credits come in English: asked in pt-BR, TMDB returns many directors only in their original script.
+    en = request(f'movie/{movie_id}', {'language':'en-US', 'append_to_response':'credits'})
     if pt.get('id') != movie_id or en.get('id') != movie_id: raise RuntimeError('TMDB_IDENTITY_MISMATCH')
     images = request(f'movie/{movie_id}/images', {'include_image_language':','.join(dict.fromkeys([pt.get('original_language','en'),'null','en']))})
-    directors = [person for person in pt.get('credits',{}).get('crew',[]) if person.get('job') == 'Director']
+    directors = [person for person in en.get('credits',{}).get('crew',[]) if person.get('job') == 'Director']
     date = pt.get('release_date') or None
     result = {
         'tmdb_id':movie_id, 'title':pt.get('title') or en.get('title') or '',

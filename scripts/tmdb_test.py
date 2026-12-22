@@ -19,8 +19,8 @@ class AdapterTests(unittest.TestCase):
     def test_two_official_locales_and_public_metadata_are_cached_locally(self):
         requests=[]
         base={'id':42,'original_title':'Original','original_language':'ja','release_date':'1953-11-03','runtime':136,'production_countries':[{'iso_3166_1':'JP','name':'Japan'}],'genres':[{'id':18,'name':'Drama'}]}
-        pt={**base,'title':'Título oficial','overview':'Sinopse oficial em português','credits':{'crew':[{'id':77,'name':'Test Director','job':'Director'}]},'external_ids':{'imdb_id':'tt12345'}}
-        en={**base,'title':'Official title','overview':'Official English synopsis'}
+        pt={**base,'title':'Título oficial','overview':'Sinopse oficial em português','credits':{'crew':[{'id':77,'name':'監督','job':'Director'}]},'external_ids':{'imdb_id':'tt12345'}}
+        en={**base,'title':'Official title','overview':'Official English synopsis','credits':{'crew':[{'id':77,'name':'Test Director','job':'Director'}]}}
         class Opener:
             def open(self,request,timeout):
                 requests.append(request)
@@ -34,6 +34,7 @@ class AdapterTests(unittest.TestCase):
             result=bridge.enrich(42,temp)
             self.assertEqual(result['translations']['pt-BR']['synopsis'],pt['overview'])
             self.assertEqual(result['translations']['en']['synopsis'],en['overview'])
+            self.assertEqual(result['directors'],['Test Director'])
             self.assertEqual(result['entity_refs']['directors'][0]['id'],'tmdb-77')
             self.assertTrue((Path(temp)/'public'/result['poster'].lstrip('/')).exists())
             self.assertNotIn('copies',result)
