@@ -43289,5 +43289,176 @@
     "countries": ["Estados Unidos"],
     "genres": ["Comédia", "Romance"],
     "original_languages": ["en"]
+  },
+  {
+    "id": "PVCA-000740",
+    "slug": "bringing-up-baby-1938",
+    "title": "Bringing Up Baby",
+    "year": 1938,
+    "copies": [
+      {
+        "id": "pvca-000740-archive",
+        "resolution": "1080p",
+        "size_gib": 26.186330327764153,
+        "format": "MKV",
+        "audio_languages": ["en"],
+        "subtitle_languages": ["pt-BR", "en"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000740-archive",
+    "poster": "/posters/tmdb-900-vTNNOtemaYmtx3k2NpsLMRJKEwZ.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/bringing-up-baby-1938-1080p",
+        "copy_id": "pvca-000740-archive"
+      }
+    ],
+    "selections": [],
+    "tmdb_id": 900,
+    "added_at": "2026-12-22",
+    "original_title": "Bringing Up Baby",
+    "release_date": "1938-02-18",
+    "runtime_minutes": 102,
+    "imdb_id": "tt0029947",
+    "translations": {
+      "pt-BR": {
+        "title": "Levada da Breca",
+        "synopsis": "Ao tentar garantir uma doação de US $ 1 milhão para seu museu, um paleontólogo confuso é perseguido por uma herdeira volúvel e muitas vezes irritante e seu animal de estimação o leopardo Baby."
+      },
+      "en": {
+        "title": "Bringing Up Baby",
+        "synopsis": "David Huxley is waiting to get a bone he needs for his museum collection. Through a series of strange circumstances, he meets Susan Vance, and the duo have a series of misadventures which include a leopard called Baby."
+      }
+    },
+    "synopsis": "Ao tentar garantir uma doação de US $ 1 milhão para seu museu, um paleontólogo confuso é perseguido por uma herdeira volúvel e muitas vezes irritante e seu animal de estimação o leopardo Baby.",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Estados Unidos"],
+        "genres": ["Comédia", "Romance"]
+      },
+      "en": {
+        "countries": ["United States"],
+        "genres": ["Comedy", "Romance"]
+      }
+    },
+    "directors": ["Howard Hawks"],
+    "countries": ["Estados Unidos"],
+    "genres": ["Comédia", "Romance"],
+    "original_languages": ["en"]
+  },
+  {
+    "id": "PVCA-000741",
+    "slug": "invasion-1969",
+    "title": "Invasion",
+    "year": 1969,
+    "copies": [
+      {
+        "id": "pvca-000741-archive",
+        "resolution": "480i",
+        "size_gib": 3.7311984729021788,
+        "format": "MKV",
+        "audio_languages": ["es"],
+        "subtitle_languages": ["pt-BR", "es", "en", "fr"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000741-archive",
+    "poster": "/posters/tmdb-163924-yskxJ8JfK3E221PKdBvHEy6zAb3.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/invasion-1969-480p",
+        "copy_id": "pvca-000741-archive"
+      }
+    ],
+    "selections": [],
+    "tmdb_id": 163924,
+    "added_at": "2026-12-22",
+    "original_title": "Invasión",
+    "release_date": "1969-10-16",
+    "runtime_minutes": 126,
+    "imdb_id": "tt0064490",
+    "translations": {
+      "pt-BR": {
+        "title": "Invasión",
+        "synopsis": "A cidade de Aquilea foi sitiada por invasores sinistros. Um grupo de homens de meia idade está determinado a resistir a eles e a defender a cidade. São organizadas reuniões clandestinas, os planos são feitos e estratégias são propostas… mas será que é realmente possível combater uma invasão?"
+      },
+      "en": {
+        "title": "Invasion",
+        "synopsis": "Hearing the summons from an elderly man, a volunteer troop of middle-aged men gather to defend their country from dark foreign invaders."
+      }
+    },
+    "synopsis": "A cidade de Aquilea foi sitiada por invasores sinistros. Um grupo de homens de meia idade está determinado a resistir a eles e a defender a cidade. São organizadas reuniões clandestinas, os planos são feitos e estratégias são propostas… mas será que é realmente possível combater uma invasão?",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Argentina"],
+        "genres": ["Drama", "Ficção científica"]
+      },
+      "en": {
+        "countries": ["Argentina"],
+        "genres": ["Drama", "Science Fiction"]
+      }
+    },
+    "directors": ["Hugo Santiago"],
+    "countries": ["Argentina"],
+    "genres": ["Drama", "Ficção científica"],
+    "original_languages": ["es"]
+  },
+  {
+    "id": "PVCA-000742",
+    "slug": "red-line-7000-1965",
+    "title": "Red Line 7000",
+    "year": 1965,
+    "copies": [
+      {
+        "id": "pvca-000742-archive",
+        "resolution": "1080p",
+        "size_gib": 21.19269511755556,
+        "format": "MKV",
+        "audio_languages": ["en"],
+        "subtitle_languages": ["pt-BR", "en"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000742-archive",
+    "poster": "/posters/tmdb-80046-pOFk3tqMaQx3oH9eU2s6G0s1Z5M.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/red-line-7000-1965-1080p",
+        "copy_id": "pvca-000742-archive"
+      }
+    ],
+    "selections": [],
+    "tmdb_id": 80046,
+    "added_at": "2026-12-22",
+    "original_title": "Red Line 7000",
+    "release_date": "1965-11-09",
+    "runtime_minutes": 110,
+    "imdb_id": "tt0059641",
+    "translations": {
+      "pt-BR": {
+        "title": "Faixa Vermelha 7000",
+        "synopsis": "O filme conta a história de três pilotos de corrida e três mulheres, que estão constantemente preocupadas com a vida de seus namorados. Jim Loomis (Anthony Rogers) e Mike Marsh (James Caan) disputam na equipe de Pat Cassarian (Norman Alden). Jim está esperando sua noiva Holly (Gail Hire), mas antes que ela chegue, ele sofre um acidente e morre na corrida. Um novo piloto entra para o time, o jovem ambicioso Ned Arp (John Robert Crawford), que começa a flertar com a irmã de Pat, Julie (Laura Devon). Outro piloto, Dan McCall (Skip Ward) se junta ao time e logo se interessa por Holly. Entre idas e vindas do amor e das corridas, a pergunta central é: Quem vai ficar com quem?"
+      },
+      "en": {
+        "title": "Red Line 7000",
+        "synopsis": "The lives and passions of a stock car team are revealed against the turbulent backdrop of the professional racing world."
+      }
+    },
+    "synopsis": "O filme conta a história de três pilotos de corrida e três mulheres, que estão constantemente preocupadas com a vida de seus namorados. Jim Loomis (Anthony Rogers) e Mike Marsh (James Caan) disputam na equipe de Pat Cassarian (Norman Alden). Jim está esperando sua noiva Holly (Gail Hire), mas antes que ela chegue, ele sofre um acidente e morre na corrida. Um novo piloto entra para o time, o jovem ambicioso Ned Arp (John Robert Crawford), que começa a flertar com a irmã de Pat, Julie (Laura Devon). Outro piloto, Dan McCall (Skip Ward) se junta ao time e logo se interessa por Holly. Entre idas e vindas do amor e das corridas, a pergunta central é: Quem vai ficar com quem?",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Estados Unidos"],
+        "genres": ["Ação", "Drama"]
+      },
+      "en": {
+        "countries": ["United States"],
+        "genres": ["Action", "Drama"]
+      }
+    },
+    "directors": ["Howard Hawks"],
+    "countries": ["Estados Unidos"],
+    "genres": ["Ação", "Drama"],
+    "original_languages": ["en"]
   }
 ]
