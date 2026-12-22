@@ -224,22 +224,27 @@ export function convertCanonical(input, options = {}) {
 }
 
 // Source copy facts and supplied synopses take precedence over enrichment.
-export function mergeEnrichment(record, enriched) {
+// `current` is the ficha already in the catalog, if any: TMDB only fills what it lacks.
+export function mergeEnrichment(supplied, enriched, current = {}) {
+  const filled = (value) =>
+    value != null &&
+    value !== "" &&
+    (!Array.isArray(value) || value.length > 0);
+  const record = { ...supplied };
+  for (const [field, value] of Object.entries(current))
+    if (!filled(record[field])) record[field] = value;
   const present = Object.fromEntries(
-    Object.entries(record).filter(
-      ([, value]) =>
-        value !== null &&
-        value !== "" &&
-        (!Array.isArray(value) || value.length)
-    )
+    Object.entries(record).filter(([, value]) => filled(value))
   );
   const localized = {};
   for (const lang of ["pt-BR", "en"])
     localized[lang] = {
       ...enriched.translations?.[lang],
       ...Object.fromEntries(
-        Object.entries(record.translations?.[lang] ?? {}).filter(
-          ([, v]) => v !== null && v !== ""
+        [current, supplied].flatMap((source) =>
+          Object.entries(source.translations?.[lang] ?? {}).filter(([, v]) =>
+            filled(v)
+          )
         )
       ),
     };
@@ -307,6 +312,20 @@ export function mergeEnrichment(record, enriched) {
         else delete metadata[lang][field];
       }
   }
+  // The catalog's labels stay while the names do; labels in the imported file win over all.
+  const unchanged = (field) =>
+    !filled(supplied[field]) ||
+    JSON.stringify(supplied[field]) === JSON.stringify(current[field]);
+  for (const [source, applies] of [
+    [current, unchanged],
+    [supplied, () => true],
+  ])
+    for (const [lang, fields] of Object.entries(
+      source.localized_metadata ?? {}
+    ))
+      for (const [field, value] of Object.entries(fields))
+        if (filled(value) && applies(field))
+          (metadata[lang] ??= {})[field] = value;
   // Required empty arrays must survive; absence is not a fabricated value.
   return {
     ...enriched,

@@ -1,7 +1,7 @@
 import type { CatalogPreviewFilm } from "./catalog-preview";
 import { catalog } from "./catalog";
-import { catalogCopy, hasPtBr } from "../lib/catalog";
-import { isUhd } from "../../scripts/lib/catalog.mjs";
+import { hasPtBr } from "../lib/catalog";
+import { hasUhd } from "../../scripts/lib/catalog.mjs";
 import { editorial } from "./editorial";
 import {
   validateEditorial,
@@ -16,8 +16,7 @@ export const selections = editorial.selections.map((selection) => ({
       ? (manualSelectionFilms(selection, catalog) as CatalogPreviewFilm[])
       : catalog.filter((film) => {
           if (selection.rule === "pt-br") return hasPtBr(film);
-          if (selection.rule === "4k")
-            return isUhd(catalogCopy(film)?.resolution);
+          if (selection.rule === "4k") return hasUhd(film);
           return false;
         }),
 }));

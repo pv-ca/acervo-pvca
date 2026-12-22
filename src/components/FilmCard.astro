@@ -5,7 +5,7 @@ const { lang, t, path } = getI18n(Astro.url);
 import type { CatalogPreviewFilm } from "../data/catalog-preview";
 import Poster from "./Poster.astro";
 import { catalogCopy, formatGiB, hasPtBr } from "../lib/catalog";
-import { isUhd } from "../../scripts/lib/catalog.mjs";
+import { hasUhd } from "../../scripts/lib/catalog.mjs";
 
 interface Props {
   film: CatalogPreviewFilm;
@@ -32,7 +32,7 @@ const normalizedTitle = film.title
   data-title={normalizedTitle}
   data-year={film.year}
   data-ptbr={ptBr ? "true" : "false"}
-  data-uhd={isUhd(copy?.resolution) ? "true" : "false"}
+  data-uhd={hasUhd(film) ? "true" : "false"}
 >
   <Poster film={film} decorative />
 

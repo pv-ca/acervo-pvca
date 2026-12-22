@@ -1,6 +1,0 @@
----
-import type {CatalogPreviewFilm} from '../data/catalog-preview';
-interface Props {film: CatalogPreviewFilm;}
-const {film} = Astro.props;
----
-<a class="index-row" href={`/filmes/${film.slug}/`}><span>{film.title}</span><span>{film.director} · {film.year}</span></a>

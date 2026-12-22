@@ -18,7 +18,12 @@ import {
   validateLink,
 } from "./lib/catalog.mjs";
 import { validateEditorial } from "./lib/editorial.mjs";
-import { saveManual, allRecords, planImport } from "./lib/database.mjs";
+import {
+  saveManual,
+  allRecords,
+  planImport,
+  findRecord,
+} from "./lib/database.mjs";
 import { enrichTmdb, tmdbStatus } from "./lib/tmdb.mjs";
 import {
   isCanonical,
@@ -297,6 +302,7 @@ export function createAdmin(
             "O JSON deve conter uma lista de até 10.000 filmes."
           );
           const db = database(),
+            known = allRecords(db),
             records = [],
             sourceIndices = [],
             failures = conversion?.failures ?? [];
@@ -305,7 +311,9 @@ export function createAdmin(
             if (data.enrich && record?.tmdb_id) {
               try {
                 const enriched = await enrichTmdb(root, record.tmdb_id);
-                records.push(mergeEnrichment(record, enriched));
+                records.push(
+                  mergeEnrichment(record, enriched, findRecord(known, record))
+                );
                 sourceIndices.push(conversion?.indices[index] ?? index);
               } catch (error) {
                 failures.push({
@@ -470,16 +478,16 @@ export function createAdmin(
             ([, row]) => row.fields.id === data.id
           );
           db.deletedFilms ??= {};
-          assert(
-            !db.deletedFilms[data.id],
-            "Já existe uma ficha excluída com esta identidade."
-          );
+          // A film published again after a deletion replaces its old deleted copy.
           db.deletedFilms[data.id] = {
             key: pair[0],
             row: pair[1],
             record,
             editorial: structuredClone(transaction.editorial),
-            drafts: transaction.drafts.filter((film) => film.id === data.id),
+            drafts: [
+              ...(db.deletedFilms[data.id]?.drafts ?? []),
+              ...transaction.drafts.filter((film) => film.id === data.id),
+            ].slice(-1),
           };
           delete db.films[pair[0]];
           db.revision++;
@@ -591,10 +599,6 @@ export function createAdmin(
             (duplicate.id === data.id && duplicate.slug === data.slug),
           "Endereço ou identificador em uso."
         );
-        save(".local-admin/drafts.json", [
-          ...records.filter((f) => f.id !== data.id),
-          data,
-        ]);
         const db = database();
         const existing = Object.values(db.films).find(
           (row) => row.fields.id === data.id
@@ -605,6 +609,11 @@ export function createAdmin(
             (current) => saveManual(current, data, false),
             fingerprint(db)
           );
+        // Last, so a ficha the database refuses leaves no draft behind.
+        save(".local-admin/drafts.json", [
+          ...records.filter((f) => f.id !== data.id),
+          data,
+        ]);
       } else if (pathname === "/api/apply") {
         validateDraft(data);
         const errors = validateCatalog([data], schema, path("public"));

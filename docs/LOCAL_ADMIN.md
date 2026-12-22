@@ -52,7 +52,8 @@ array order, release year, poster, file size or a service URL.
 Manual selections use explicitly chosen film slugs and matching declared catalog
 membership. Saving selection definitions reconciles those titles in final film
 records; removing a selection preserves the films. Preview membership is driven
-by the editable definitions. Automatic pt-BR/4K rules use the selected copy.
+by the editable definitions. Automatic pt-BR/4K rules look at every copy.
+A ficha that left the published catalog becomes a local draft.
 Create an editorial definition before expecting a new imported selection title
 to have a public entry. Home selection order follows `homeSelectionIds`.
 

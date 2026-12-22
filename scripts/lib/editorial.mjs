@@ -123,8 +123,9 @@ export function validateEditorial(value, catalog) {
 
 // Membership is keyed by stable slugs, never by translated selection titles.
 export function manualSelectionFilms(selection, catalog) {
-  const slugs = new Set(selection.filmSlugs);
-  return catalog.filter((film) => slugs.has(film.slug));
+  // The saved order chooses the posters of /selecoes/; the selection page sorts its own list.
+  const bySlug = new Map(catalog.map((film) => [film.slug, film]));
+  return selection.filmSlugs.map((slug) => bySlug.get(slug)).filter(Boolean);
 }
 
 // Films added on the same day keep the order they entered the catalog, newest first.

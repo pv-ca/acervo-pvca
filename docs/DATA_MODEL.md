@@ -79,7 +79,7 @@ Cada card publicado em `/filmes/` segue a mesma hierarquia:
 2. título;
 3. direção e ano;
 4. resolução e tamanho da cópia selecionada;
-5. `pt-BR` como informação adicional quando a cópia selecionada tiver legenda em Português (Brasil).
+5. `pt-BR` como informação adicional quando alguma cópia tiver legenda em Português (Brasil).
 
 A grade e a lista são duas apresentações da mesma projeção e devem usar a mesma `catalogCopyId`.
 
@@ -120,7 +120,8 @@ Continuam fora da projeção pública:
 The runtime preview in `src/data/catalog-preview.ts` intentionally allows missing
 poster and copy metadata. It is not the final public catalog and does not import
 `catalog.sample.json`, which remains a schema example rather than verified data.
-Statistics count only the active runtime records and the explicitly selected copy.
+Statistics count only the active runtime records; pt-BR, 4K and Full HD go by any
+copy, and a film with a 4K copy does not count as Full HD.
 No operational availability field is used in the interface.
 
 `src/lib/catalog.ts` resolves `catalogCopyId` without a fallback to array order or

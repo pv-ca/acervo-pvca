@@ -5,6 +5,8 @@ import { createHash } from "node:crypto";
 import { convertCanonical, mergeEnrichment } from "./lib/canonical.mjs";
 import { enrichTmdb } from "./lib/tmdb.mjs";
 import { validateCatalog } from "./lib/catalog.mjs";
+import { allRecords, findRecord } from "./lib/database.mjs";
+import { readDatabase } from "./lib/store.mjs";
 const root = fileURLToPath(new URL("../", import.meta.url));
 const [input, ...flags] = process.argv.slice(2);
 if (
@@ -27,6 +29,7 @@ const converted = convertCanonical(source, {
 });
 const folder = resolve(root, ".local-admin/canonical-import");
 mkdirSync(folder, { recursive: true });
+const known = allRecords(readDatabase(root));
 const records = new Array(converted.records.length),
   errors = [];
 let completed = 0,
@@ -42,7 +45,8 @@ async function worker() {
     try {
       records[index] = mergeEnrichment(
         record,
-        await enrichTmdb(root, record.tmdb_id)
+        await enrichTmdb(root, record.tmdb_id),
+        findRecord(known, record)
       );
     } catch (error) {
       records[index] = record;

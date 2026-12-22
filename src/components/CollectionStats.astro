@@ -3,8 +3,8 @@ import { getI18n } from "../lib/i18n";
 const { lang, t } = getI18n(Astro.url);
 
 import { catalog } from "../data/catalog";
-import { catalogCopy, hasPtBr } from "../lib/catalog";
-import { isFullHd, isUhd } from "../../scripts/lib/catalog.mjs";
+import { hasPtBr } from "../lib/catalog";
+import { hasFullHd, hasUhd } from "../../scripts/lib/catalog.mjs";
 import { selections } from "../data/selections";
 const copies = catalog.flatMap((film) => film.copies ?? []);
 const hasCompleteSizes =
@@ -24,14 +24,8 @@ const formattedTB =
 const stats = [
   [catalog.length, t("filmes catalogados")],
   [catalog.filter(hasPtBr).length, t("com legendas em português")],
-  [
-    catalog.filter((film) => isUhd(catalogCopy(film)?.resolution)).length,
-    t("em 4K"),
-  ],
-  [
-    catalog.filter((film) => isFullHd(catalogCopy(film)?.resolution)).length,
-    t("em Full HD"),
-  ],
+  [catalog.filter(hasUhd).length, t("em 4K")],
+  [catalog.filter(hasFullHd).length, t("em Full HD")],
   [
     selections.filter((selection) => selection.films.length).length,
     t("seleções com filmes"),

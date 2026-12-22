@@ -462,6 +462,26 @@ function addLink(
   parent.append(remove);
   $("#links").append(parent);
 }
+// Checked values keep their saved order; new ones go to the end.
+function checkedInOrder(parent, saved = []) {
+  const checked = [...$(parent).querySelectorAll("input:checked")].map(
+    (input) => input.value
+  );
+  return [
+    ...saved.filter((value) => checked.includes(value)),
+    ...checked.filter((value) => !saved.includes(value)),
+  ];
+}
+// An empty field the ficha never had stays out, so saving without editing changes nothing.
+function dropNewEmpty(value, saved) {
+  for (const [key, entry] of Object.entries(value))
+    if (entry && typeof entry === "object") {
+      dropNewEmpty(entry, saved?.[key]);
+      if (saved?.[key] === undefined && !Object.keys(entry).length)
+        delete value[key];
+    } else if (entry === null && saved?.[key] === undefined) delete value[key];
+  return value;
+}
 function collectFilm() {
   if (!currentFilm) throw Error("Escolha um filme ou clique em Novo filme.");
   const result = structuredClone(currentFilm),
@@ -485,12 +505,22 @@ function collectFilm() {
   result.tmdb_id = form.elements.tmdb_id.value
     ? Number(form.elements.tmdb_id.value)
     : null;
+  // The form shows the main text where pt-BR has none; unedited, it is not a translation.
+  const savedPt = currentFilm.translations?.["pt-BR"];
+  const ptText = (key, value) =>
+    savedPt?.[key] === undefined && value === result[key] ? null : value;
   result.translations = {
     "pt-BR": {
-      ...result.translations?.["pt-BR"],
-      title: form.elements.title_pt.value.trim() || result.title,
-      synopsis: form.elements.synopsis_pt.value.trim() || null,
-      collection_note: result.collection_note,
+      ...savedPt,
+      title: ptText(
+        "title",
+        form.elements.title_pt.value.trim() || result.title
+      ),
+      synopsis: ptText(
+        "synopsis",
+        form.elements.synopsis_pt.value.trim() || null
+      ),
+      collection_note: ptText("collection_note", result.collection_note),
     },
     en: {
       title: form.elements.title_en.value.trim() || null,
@@ -526,7 +556,7 @@ function collectFilm() {
       copy_id: parent.querySelector("[name=copy_id]").value.trim() || null,
     }))
     .filter((link) => link.url);
-  return result;
+  return dropNewEmpty(result, currentFilm);
 }
 function editSelection(selection) {
   currentSelectionId = selection?.id ?? null;
@@ -597,9 +627,10 @@ $("#home-form").addEventListener("submit", (event) => {
     };
     config.recentLimit = Number(form.elements.recentLimit.value);
     config.showStats = form.elements.showStats.checked;
-    config.homeSelectionIds = [
-      ...$("#home-selections").querySelectorAll("input:checked"),
-    ].map((input) => input.value);
+    config.homeSelectionIds = checkedInOrder(
+      "#home-selections",
+      config.homeSelectionIds
+    );
     await api("editorial", config);
     markDirty("home-form", false);
     await load();
@@ -751,6 +782,9 @@ $("#selection-form").addEventListener("submit", (event) => {
   event.preventDefault();
   action(async () => {
     const form = event.target;
+    const previous = state.editorial.selections.find(
+      (s) => s.id === currentSelectionId
+    );
     const selected = {
       localized: {
         en: {
@@ -764,9 +798,7 @@ $("#selection-form").addEventListener("submit", (event) => {
       rule: form.elements.rule.value,
       filmSlugs:
         form.elements.rule.value === "manual"
-          ? [...$("#selection-films").querySelectorAll("input:checked")].map(
-              (input) => input.value
-            )
+          ? checkedInOrder("#selection-films", previous?.filmSlugs)
           : [],
     };
     if (
@@ -776,10 +808,11 @@ $("#selection-form").addEventListener("submit", (event) => {
     )
       throw Error("Endereço de seleção já usado.");
     const config = structuredClone(state.editorial);
-    config.selections = config.selections.filter(
-      (s) => s.id !== currentSelectionId
-    );
-    config.selections.push(selected);
+    if (previous)
+      config.selections = config.selections.map((s) =>
+        s.id === currentSelectionId ? selected : s
+      );
+    else config.selections.push(selected);
     config.homeSelectionIds = config.homeSelectionIds.map((id) =>
       id === currentSelectionId ? selected.id : id
     );
@@ -954,7 +987,7 @@ function showPart(part) {
 for (const button of document.querySelectorAll("[data-part]"))
   button.addEventListener("click", () => showPart(button.dataset.part));
 function filmMatches(film, query) {
-  return normalize(
+  const text = normalize(
     [
       film.title,
       film.original_title,
@@ -964,8 +997,17 @@ function filmMatches(film, query) {
       film.translations?.en?.title,
       film.year,
       ...(film.directors ?? []),
+      film.country,
+      ...(film.countries ?? []),
+      ...Object.values(
+        film.localized_metadata ?? film.localizedMetadata ?? {}
+      ).flatMap((metadata) => metadata.countries ?? []),
     ].join(" ")
-  ).includes(normalize(query));
+  );
+  // Every word must match, in any order, as on the public site.
+  return normalize(query)
+    .split(/\s+/)
+    .every((word) => text.includes(word));
 }
 function renderGallery() {
   const filter = $("#film-filter").value;

@@ -155,3 +155,61 @@ test("retains normalized entities and both localized labels when all metadata co
   assert.deepEqual(merged.entity_refs.countries, [{ id: "FR" }]);
   assert.deepEqual(merged.localized_metadata.en.genres, ["Comedy"]);
 });
+
+test("enrichment keeps what the catalog has and fills only its gaps", () => {
+  const current = {
+    tmdb_id: 7,
+    title: "Mine",
+    poster: "/posters/mine.jpg",
+    directors: ["Yasujirō Ozu"],
+    genres: ["Mystery"],
+    selections: ["Cinema japonês"],
+    translations: { "pt-BR": { title: "Meu título", synopsis: null } },
+    localized_metadata: { "pt-BR": { genres: ["Meu gênero"] } },
+  };
+  const enriched = {
+    title: "TMDB",
+    poster: "/posters/tmdb.jpg",
+    directors: ["Yasujiro Ozu"],
+    genres: ["Romance"],
+    entity_refs: {
+      directors: [{ id: "tmdb-1" }],
+      genres: [{ id: "tmdb-2" }],
+    },
+    translations: { "pt-BR": { title: "TMDB", synopsis: "Sinopse" } },
+    localized_metadata: { "pt-BR": { genres: ["Romance"] } },
+  };
+  const merged = mergeEnrichment({ tmdb_id: 7, year: 1962 }, enriched, current);
+  assert.deepEqual(
+    [merged.title, merged.poster, merged.year],
+    ["Mine", "/posters/mine.jpg", 1962]
+  );
+  assert.deepEqual(merged.directors, ["Yasujirō Ozu"]);
+  assert.deepEqual(merged.selections, ["Cinema japonês"]);
+  assert.deepEqual(merged.entity_refs, {});
+  assert.deepEqual(merged.translations["pt-BR"], {
+    title: "Meu título",
+    synopsis: "Sinopse",
+  });
+  assert.deepEqual(merged.localized_metadata["pt-BR"].genres, ["Meu gênero"]);
+  // The file repeats the genre the catalog has: its translation stays.
+  assert.deepEqual(
+    mergeEnrichment({ genres: ["Mystery"] }, enriched, current)
+      .localized_metadata["pt-BR"].genres,
+    ["Meu gênero"]
+  );
+  const own = { "pt-BR": { genres: ["Do arquivo"] } };
+  assert.deepEqual(
+    mergeEnrichment(
+      { genres: ["Western"], localized_metadata: own },
+      enriched,
+      current
+    ).localized_metadata["pt-BR"].genres,
+    ["Do arquivo"]
+  );
+  // What the imported file itself says still wins.
+  assert.equal(
+    mergeEnrichment({ title: "File" }, enriched, current).title,
+    "File"
+  );
+});

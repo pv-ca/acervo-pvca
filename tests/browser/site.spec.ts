@@ -1,21 +1,22 @@
 import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import { readFileSync } from "node:fs";
-import { isFullHd, isUhd } from "../../scripts/lib/catalog.mjs";
+import { hasFullHd, hasUhd } from "../../scripts/lib/catalog.mjs";
 const catalog = JSON.parse(readFileSync("data/public/catalog.json", "utf8"));
 const editorial = JSON.parse(
   readFileSync("data/public/editorial.json", "utf8")
 );
-const selectedResolution = (film: {
-  copies: { id: string; resolution: string }[];
-  catalog_copy_id: string;
-}) => film.copies.find((copy) => copy.id === film.catalog_copy_id)?.resolution;
-const uhdFilms: number = catalog.filter((film: never) =>
-  isUhd(selectedResolution(film))
+const uhdFilms: number = catalog.filter(hasUhd).length;
+// Written out here, not shared with the site: any copy with pt-BR subtitles counts.
+const ptBrFilms: number = catalog.filter(
+  (film: { copies: { subtitle_languages: string[] }[] }) =>
+    film.copies.some((copy) =>
+      copy.subtitle_languages.some((language) =>
+        ["pt-BR", "Português (Brasil)"].includes(language)
+      )
+    )
 ).length;
-const fullHdFilms: number = catalog.filter((film: never) =>
-  isFullHd(selectedResolution(film))
-).length;
+const fullHdFilms: number = catalog.filter(hasFullHd).length;
 const slug: string = catalog[0].slug;
 const selection: string = editorial.homeSelectionIds[0];
 const routes = [
@@ -88,6 +89,18 @@ test("catalog search, both filters, sort, grid/list and counts", async ({
   expect(
     await page.locator(".film-card:not([hidden])").count()
   ).toBeGreaterThan(0);
+  const japan = catalog.filter(
+    (film: { localized_metadata?: Record<string, { countries?: string[] }> }) =>
+      film.localized_metadata?.["pt-BR"]?.countries?.includes("Japão")
+  ).length;
+  await page.locator("#filmSearch").fill("japao");
+  expect(
+    await page.locator(".film-card:not([hidden])").count()
+  ).toBeGreaterThanOrEqual(japan);
+  await page.locator("#filmSearch").fill("1954 kurosawa");
+  await expect(
+    page.locator('.film-card[href$="/seven-samurai-1954/"]')
+  ).toBeVisible();
   for (const [filter, key, value] of [
     ["ptbr", "ptbr", "true"],
     ["4k", "uhd", "true"],
@@ -108,7 +121,7 @@ test("catalog search, both filters, sort, grid/list and counts", async ({
       `${count} ${count === 1 ? "filme" : "filmes"}`
     );
     // The filter shows exactly the films the shared rule calls 4K, no more.
-    if (filter === "4k") expect(count).toBe(uhdFilms);
+    expect(count).toBe(filter === "4k" ? uhdFilms : ptBrFilms);
   }
   expect(await page.evaluate(() => Reflect.get(window, "catalogChanges"))).toBe(
     0

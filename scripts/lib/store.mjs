@@ -15,12 +15,7 @@ import { resolve } from "node:path";
 import { randomUUID, createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
-import {
-  seedDatabase,
-  allRecords,
-  publicRecords,
-  saveManual,
-} from "./database.mjs";
+import { seedDatabase, publicRecords, saveManual } from "./database.mjs";
 export const editorialVersion = (value) =>
   createHash("sha256").update(JSON.stringify(value)).digest("hex");
 export const fingerprint = (db) => JSON.stringify(db);
@@ -135,7 +130,8 @@ function load(root) {
   const records = read(resolve(root, "data/public/catalog.json"));
   const file = resolve(root, ".local-admin/database.json");
   let db = existsSync(file) ? read(file) : seedDatabase(records);
-  const old = new Map(allRecords(db).map((record) => [record.id, record]));
+  // A film kept here as a draft does not count: published again, it must become public again.
+  const old = new Map(publicRecords(db).map((record) => [record.id, record]));
   let changed = false;
   for (const record of records)
     if (JSON.stringify(old.get(record.id)) !== JSON.stringify(record)) {
@@ -148,7 +144,14 @@ function load(root) {
           (row.fields.id !== record.id || row.fields.slug !== record.slug)
         )
           delete db.films[key];
-      db = saveManual(db, record, true);
+      db = saveManual(db, record, true, false);
+      changed = true;
+    }
+  // A film that left the published catalog stays here as a draft, or the next save would publish it again.
+  const ids = new Set(records.map((record) => record.id));
+  for (const row of Object.values(db.films))
+    if (row.published && !ids.has(row.fields.id)) {
+      row.published = false;
       changed = true;
     }
   // Save the reconciliation, or every read repeats it (3 s with 170 stale records).

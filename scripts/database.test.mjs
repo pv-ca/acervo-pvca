@@ -133,6 +133,12 @@ test("a manually corrected Brazilian title survives imports without changing oth
   expected.translations["pt-BR"].title = "Título brasileiro corrigido";
   assert.deepEqual(allRecords(imported.database)[0], expected);
 });
+test("an empty list in an import does not erase the film's data", () => {
+  const original = { ...fixture(), selections: ["Mine"] };
+  const db = planImport(emptyDatabase(), [original], schema, temp).database;
+  const plan = planImport(db, [{ ...fixture(), selections: [] }], schema, temp);
+  assert.deepEqual(allRecords(plan.database)[0].selections, ["Mine"]);
+});
 test("partial imports report invalid records and retain incomplete works as private drafts", () => {
   const plan = planImport(
     emptyDatabase(),

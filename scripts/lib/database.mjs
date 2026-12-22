@@ -26,9 +26,12 @@ const normalize = (value) =>
 
 function entity(db, kind, value, reference) {
   const table = db.entities[kind];
-  const key = reference?.id
+  let key = reference?.id
     ? `${kind}:${reference.id}`
     : `${kind}:name:${hash(normalize(value))}`;
+  // Another capitalization is a correction, not the same label: it gets its own entry.
+  if (!reference?.id && table[key] && table[key].name !== value)
+    key = `${kind}:exact:${hash(value)}`;
   if (!table[key])
     table[key] = {
       id: key,
@@ -119,6 +122,11 @@ export const publicRecords = (db) =>
   Object.values(db.films)
     .filter((row) => row.published)
     .map((row) => exportFilm(db, row));
+// The ficha an incoming record belongs to, matched as an import matches it.
+export const findRecord = (records, { tmdb_id, id, slug }) =>
+  records.find((record) => tmdb_id && record.tmdb_id === tmdb_id) ??
+  records.find((record) => record.id === id) ??
+  records.find((record) => record.slug === slug);
 const leaves = (value, prefix = "") =>
   Object.entries(value).flatMap(([key, entry]) => {
     const path = prefix ? `${prefix}.${key}` : key;
@@ -135,7 +143,10 @@ function set(value, path, entry) {
   for (const key of parts.slice(0, -1)) obj = obj[key] ??= {};
   obj[parts.at(-1)] = entry;
 }
-export function saveManual(db, record, published) {
+const isEmpty = (value) =>
+  value == null || value === "" || (Array.isArray(value) && !value.length);
+// `manual` is false when the published catalog is read back: nobody edited those fields here, so none is locked.
+export function saveManual(db, record, published, manual = true) {
   const next = structuredClone(db);
   const matches = Object.entries(next.films).filter(
     ([key, row]) =>
@@ -159,7 +170,12 @@ export function saveManual(db, record, published) {
   record = structuredClone(record);
   const metadataLocks = [];
   for (const field of ["countries", "genres", "original_languages"])
-    if (previous && stable(record[field]) !== stable(old[field])) {
+    if (
+      manual &&
+      previous &&
+      stable(record[field]) !== stable(old[field]) &&
+      !(isEmpty(record[field]) && isEmpty(old[field]))
+    ) {
       for (const lang of ["pt-BR", "en"]) {
         if (record.localized_metadata?.[lang])
           delete record.localized_metadata[lang][field];
@@ -167,23 +183,23 @@ export function saveManual(db, record, published) {
       }
     }
   const row = normalizeFilm(next, record, previous);
-  row.locks = [
-    ...new Set([
-      ...row.locks,
-      ...metadataLocks,
-      ...leaves(record)
-        .filter(
-          ([path, value]) =>
-            stable(value) !== stable(get(old, path)) &&
-            (previous ||
-              (value != null &&
-                value !== "" &&
-                (!Array.isArray(value) || value.length)))
-        )
-        .map(([path]) => path),
-    ]),
-  ];
+  if (manual)
+    row.locks = [
+      ...new Set([
+        ...row.locks,
+        ...metadataLocks,
+        ...leaves(record)
+          .filter(
+            ([path, value]) =>
+              stable(value) !== stable(get(old, path)) &&
+              !(isEmpty(value) && isEmpty(get(old, path)))
+          )
+          .map(([path]) => path),
+      ]),
+    ];
   row.published = published;
+  // A save that changed nothing is not a new revision.
+  if (stable(row) === stable(previous)) return db;
   next.films[key] = row;
   next.revision++;
   return next;
@@ -308,8 +324,8 @@ export function planImport(db, input, schema, publicDir) {
             result.protected.push(path);
           continue;
         }
-        if ((value !== null && value !== "") || !previous)
-          set(merged, path, value);
+        // An empty value in an import is a gap, never an order to erase.
+        if (!isEmpty(value) || !previous) set(merged, path, value);
       }
       // A protected manual relationship must not acquire IDs from different incoming names.
       const safeRefs = Object.fromEntries(

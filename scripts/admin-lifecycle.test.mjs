@@ -201,6 +201,31 @@ test("film removal is identity checked, recoverable, and reconciles editorial re
     );
     assert.equal((await state()).drafts.length, 1);
     assert.equal((await state()).catalog.length, 1);
+    // A draft the database refuses (same TMDB film as a published ficha) is not kept.
+    assert.equal(
+      (
+        await post("draft", {
+          ...draft,
+          id: "ghost",
+          slug: "ghost",
+          tmdb_id: film.tmdb_id,
+        })
+      ).status,
+      400
+    );
+    assert.equal((await state()).drafts.length, 1);
+    // A film deleted here and published again elsewhere can be deleted again.
+    const again = (await state()).catalog[0];
+    const remove2 = () =>
+      post("film/delete", { id: again.id, slug: again.slug, expected: again });
+    const published = readFileSync(join(dir, "data/public/catalog.json"));
+    assert.equal((await remove2()).status, 200);
+    writeFileSync(join(dir, "data/public/catalog.json"), published);
+    assert.equal((await remove2()).status, 200);
+    assert.equal(
+      (await post("film/restore", { id: again.id, slug: again.slug })).status,
+      200
+    );
     // Simulate an interrupted admin commit: the journal must recover all linked files.
     const backups = readdirSync(join(dir, ".local-admin/backups")).filter(
       (name) => name.startsWith("admin-")

@@ -114,6 +114,15 @@ test("all 26 reviewed selections have valid references and consistent public mir
   );
 });
 
+test("a manual selection keeps its saved order", () => {
+  assert.deepEqual(
+    manualSelectionFilms({ filmSlugs: ["b", "gone", "a"] }, [
+      { slug: "a" },
+      { slug: "b" },
+    ]).map((film) => film.slug),
+    ["b", "a"]
+  );
+});
 test("selection validation errors are available in English in the admin", () => {
   assert.equal(
     translateAdmin("en", "Seleção french: filme inexistente."),

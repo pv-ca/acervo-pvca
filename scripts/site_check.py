@@ -187,11 +187,11 @@ def validate(root, base, site):
         if selection['rule'] == 'manual':
             return any(r['slug'] in selection['filmSlugs'] for r in records)
         for record in records:
-            copy = next(c for c in record['copies'] if c['id'] == record['catalog_copy_id'])
-            if selection['rule'] == '4k' and resolution_lines(copy['resolution']) > 1080:
-                return True
-            if selection['rule'] == 'pt-br' and any(v in ['pt-BR', 'Português (Brasil)'] for v in copy.get('subtitle_languages', [])):
-                return True
+            for copy in record['copies']:
+                if selection['rule'] == '4k' and resolution_lines(copy['resolution']) > 1080:
+                    return True
+                if selection['rule'] == 'pt-br' and any(v in ['pt-BR', 'Português (Brasil)'] for v in copy.get('subtitle_languages', [])):
+                    return True
         return False
 
     expected_routes = 2 * (len(records) + 5 + sum(selection_exists(s) for s in editorial['selections'])) + 2

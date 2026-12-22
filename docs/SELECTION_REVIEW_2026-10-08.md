@@ -21,7 +21,8 @@ The other 19 lists remain unchanged. All nine director selections were reconcile
 against exact direction credits. The 1950s list was checked against release years.
 The five thematic lists and American noir were reviewed using the stored synopses;
 no keyword classifier or automatic genre enrollment was added. The pt-BR and 4K
-rules still describe the catalog copy, not every variant of a film.
+rules still describe the catalog copy, not every variant of a film (changed on
+2026-12-22: any copy of the film counts).
 
 ## National-cinema decisions
 

@@ -17,6 +17,11 @@ import { editorial } from "../data/editorial";
 const featuredFilm = sourceFeatured
   ? localizeFilm(sourceFeatured, lang)
   : undefined;
+const featuredNote =
+  editorial.featuredNotes?.[lang] ||
+  (lang === "pt-BR" && editorial.featuredNote) ||
+  sourceFeatured?.translations?.[lang]?.collection_note ||
+  (lang === "pt-BR" && sourceFeatured?.collectionNote);
 const recentFilms = sourceRecent.map((film) => localizeFilm(film, lang));
 ---
 
@@ -46,6 +51,7 @@ const recentFilms = sourceRecent.map((film) => localizeFilm(film, lang));
             <strong>{featuredFilm.title}</strong>
             {featuredFilm.director} · {featuredFilm.year} ·{" "}
             {featuredFilm.country}
+            {featuredNote && <em>{featuredNote}</em>}
           </span>
         </a>
       )}

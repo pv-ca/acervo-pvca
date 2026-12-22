@@ -77,6 +77,13 @@ export const isFullHd = (resolution) => {
   return lines > 720 && lines <= 1080;
 };
 
+// A film counts by its best copy, chosen for the catalog or not.
+export const hasUhd = (film) =>
+  Boolean(film.copies?.some((copy) => isUhd(copy.resolution)));
+export const hasFullHd = (film) =>
+  !hasUhd(film) &&
+  Boolean(film.copies?.some((copy) => isFullHd(copy.resolution)));
+
 // The one pt-BR subtitle rule; scripts/site_check.py repeats this list.
 export const isPtBr = (language) =>
   ["pt-BR", "Português (Brasil)"].includes(language);
@@ -217,7 +224,12 @@ export function toRuntimeFilm(film) {
       film.romanized_title,
       ...film.directors,
       film.year,
-      ...film.countries,
+      ...new Set([
+        ...film.countries,
+        ...Object.values(film.localized_metadata ?? {}).flatMap(
+          (metadata) => metadata.countries ?? []
+        ),
+      ]),
     ]
       .filter(Boolean)
       .join(" "),

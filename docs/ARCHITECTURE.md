@@ -146,8 +146,8 @@ site and admin picker must not union these members with imported `film.selection
 strings. Those strings are a compatibility projection; they cannot reintroduce a
 film removed by the editor or change membership after a title translation.
 
-Only the `pt-br` and `4k` selections are automatic. They inspect the explicitly
-selected catalog copy. Director, period, national-cinema and thematic selections
+Only the `pt-br` and `4k` selections are automatic. They inspect every
+copy of the film. Director, period, national-cinema and thematic selections
 remain explicit, editable lists. Importing metadata or discovering another
 production country must not enroll a film into a curated selection.
 

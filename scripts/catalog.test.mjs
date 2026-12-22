@@ -20,6 +20,8 @@ import {
   isPtBr,
   isUhd,
   isFullHd,
+  hasUhd,
+  hasFullHd,
   resolutionLines,
 } from "./lib/catalog.mjs";
 import { languagePath, routePath } from "./i18n/public.mjs";
@@ -116,6 +118,26 @@ test("4K and Full HD go by real lines, cropped widescreen included", () => {
   assert.equal(resolutionLines("3600×2160"), 2160);
   for (const value of ["×1608", "foo×2160", "1608", "p"])
     assert.equal(resolutionLines(value), 0);
+});
+test("a film counts by its best copy, not only the chosen one", () => {
+  const film = (...lines) => ({
+    copies: lines.map((resolution) => ({ resolution })),
+  });
+  assert.ok(hasUhd(film("1080p", "2160p")));
+  assert.ok(!hasFullHd(film("1080p", "2160p")));
+  assert.ok(hasFullHd(film("480p", "1080p")));
+  assert.ok(!hasUhd(film("1080p")));
+});
+test("search finds a country by its name in either language", () => {
+  const { searchable } = toRuntimeFilm({
+    ...fixture(),
+    countries: ["Japan"],
+    localized_metadata: {
+      "pt-BR": { countries: ["Japão"] },
+      en: { countries: ["Japan"] },
+    },
+  });
+  assert.match(searchable, /Japan Japão$/);
 });
 test("accepts a complete projection and maps the explicitly chosen copy", () => {
   const film = fixture();
@@ -290,6 +312,9 @@ test("a real projection drives static pages without preview films or invented ed
     rule: "manual",
     filmSlugs: ["fixture-2000"],
   });
+  editorial.featuredSlug = "fixture-2000";
+  editorial.featuredNote = "Nota teste";
+  delete editorial.featuredNotes;
   writeFileSync(
     join(site, "data/public/editorial.json"),
     JSON.stringify(editorial)
@@ -319,6 +344,10 @@ test("a real projection drives static pages without preview films or invented ed
   );
   assert.equal(built.status, 0, built.stdout + "\n" + built.stderr);
   assert.ok(existsSync(join(site, "dist/filmes/fixture-2000/index.html")));
+  const homeOf = (page) => readFileSync(join(site, "dist", page), "utf8");
+  assert.ok(homeOf("index.html").includes("<em>Nota teste</em>"));
+  // A note that exists only in Portuguese never reaches the English page.
+  assert.ok(!homeOf("en/index.html").includes("Nota teste"));
   // The admin's Letterboxd export reads this file: films and uris are its contract.
   const exported = JSON.parse(
     readFileSync(join(site, "dist/letterboxd.json"), "utf8")

@@ -473,8 +473,13 @@ test("missing cinematic fields remain a private draft when enrichment is unavail
   );
 });
 test("an Archive item becomes a film from public evidence alone; repeats and mismatches change nothing", async () => {
-  const { observeArchive, resolutionLabel } =
+  const { observeArchive, resolutionLabel, nextFilmId } =
     await import("./lib/archive-observed.mjs");
+  // A ficha created in the panel has a slug as id.
+  assert.equal(
+    nextFilmId([{ id: "PVCA-000746" }, { id: "blade-runner-1982" }]),
+    "PVCA-000747"
+  );
   const root = environment(),
     bytes = 3 * 2 ** 30;
   const item = {

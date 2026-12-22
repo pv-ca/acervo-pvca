@@ -121,6 +121,16 @@ export function resolutionLabel(video) {
   return video.height + scan;
 }
 
+// A ficha created in the panel has its slug as id and does not count.
+export const nextFilmId = (films) =>
+  "PVCA-" +
+  String(
+    Math.max(
+      0,
+      ...films.map((film) => Number(/^PVCA-(\d+)$/.exec(film.id)?.[1] ?? 0))
+    ) + 1
+  ).padStart(6, "0");
+
 async function receiptFor(root, source, options) {
   const {
     tmdbId,
@@ -170,12 +180,7 @@ async function receiptFor(root, source, options) {
     "TMDB_DIRECTOR_DOES_NOT_MATCH_REVIEWED_CREATOR"
   );
 
-  const id =
-    known?.id ??
-    "PVCA-" +
-      String(
-        Math.max(0, ...films.map((film) => Number(film.id.split("-")[1]))) + 1
-      ).padStart(6, "0");
+  const id = known?.id ?? nextFilmId(films);
   // A provider copy already linked to another URL is a different upload (e.g. a new edition): it gets its own copy id.
   const base = `${id.toLowerCase()}-${provider}`,
     taken = (copyId) => known?.copies.some((copy) => copy.id === copyId),

@@ -184,14 +184,18 @@ const { lang, t } = getI18n(Astro.url);
   }
 
   function applyCatalog() {
-    const query =
-      search instanceof HTMLInputElement ? normalize(search.value.trim()) : "";
+    // Every word must match, in any order: "kurosawa 1950".
+    const words =
+      search instanceof HTMLInputElement
+        ? normalize(search.value).split(/\s+/).filter(Boolean)
+        : [];
 
     let visible = 0;
 
     for (const card of cards) {
       const haystack = searchable.get(card) ?? "";
-      const show = (!query || haystack.includes(query)) && matchesFilter(card);
+      const show =
+        words.every((word) => haystack.includes(word)) && matchesFilter(card);
 
       card.hidden = !show;
 

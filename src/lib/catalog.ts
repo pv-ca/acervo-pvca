@@ -15,7 +15,7 @@ export const formatGiB = (value: number, lang = "pt-BR") =>
   }).format(value)} GiB`;
 
 export const hasPtBr = (film: CatalogPreviewFilm) =>
-  Boolean(catalogCopy(film)?.subtitles?.some(isPtBr));
+  Boolean(film.copies?.some((copy) => copy.subtitles?.some(isPtBr)));
 
 /** Count works once by release year, independent of their number of copies. */
 export function filmsByDecade(films: CatalogPreviewFilm[]) {
