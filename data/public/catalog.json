@@ -43460,5 +43460,233 @@
     "countries": ["Estados Unidos"],
     "genres": ["Ação", "Drama"],
     "original_languages": ["en"]
+  },
+  {
+    "id": "PVCA-000743",
+    "slug": "that-day-on-the-beach-1983",
+    "title": "That Day, on the Beach",
+    "year": 1983,
+    "copies": [
+      {
+        "id": "pvca-000743-archive",
+        "resolution": "1080p",
+        "size_gib": 33.18371230829507,
+        "format": "MKV",
+        "audio_languages": ["zh"],
+        "subtitle_languages": ["pt-BR", "zh", "en"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000743-archive",
+    "poster": "/posters/tmdb-106373-mv5N4dIXTDbJ7Q8vvJnafKNz4ws.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/that-day-on-the-beach-1983-1080p",
+        "copy_id": "pvca-000743-archive"
+      }
+    ],
+    "selections": [],
+    "tmdb_id": 106373,
+    "added_at": "2026-12-22",
+    "original_title": "海灘的一天",
+    "release_date": "1983-04-11",
+    "runtime_minutes": 166,
+    "imdb_id": "tt0085635",
+    "translations": {
+      "pt-BR": {
+        "title": "Aquele Dia, Na Praia",
+        "synopsis": "Dois amigos que não se viam há treze anos se reencontram. Um é um pianista concertista de sucesso que acaba de voltar de uma turnê pela Europa e o outro acaba de abrir um novo negócio."
+      },
+      "en": {
+        "title": "That Day, on the Beach",
+        "synopsis": "Two friends who haven't seen each other for thirteen years reunite. One is a successful concert pianist just back from a European tour and the other has just started a new business."
+      }
+    },
+    "synopsis": "Dois amigos que não se viam há treze anos se reencontram. Um é um pianista concertista de sucesso que acaba de voltar de uma turnê pela Europa e o outro acaba de abrir um novo negócio.",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Taiwan"],
+        "genres": ["Drama", "Romance"]
+      },
+      "en": {
+        "countries": ["Taiwan"],
+        "genres": ["Drama", "Romance"]
+      }
+    },
+    "directors": ["Edward Yang"],
+    "countries": ["Taiwan"],
+    "genres": ["Drama", "Romance"],
+    "original_languages": ["zh"]
+  },
+  {
+    "id": "PVCA-000744",
+    "slug": "the-birth-of-a-nation-1915",
+    "title": "The Birth of a Nation",
+    "year": 1915,
+    "copies": [
+      {
+        "id": "pvca-000744-archive",
+        "resolution": "1080p",
+        "size_gib": 37.716444057412446,
+        "format": "MKV",
+        "audio_languages": ["zxx"],
+        "subtitle_languages": ["pt-BR"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000744-archive",
+    "poster": "/posters/tmdb-618-pNpOXpQI5GSUfiWypubYtMh9928.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/birth-of-a-nation-1915-1080p",
+        "copy_id": "pvca-000744-archive"
+      }
+    ],
+    "selections": [],
+    "tmdb_id": 618,
+    "added_at": "2026-12-22",
+    "original_title": "The Birth of a Nation",
+    "release_date": "1915-03-08",
+    "runtime_minutes": 191,
+    "imdb_id": "tt0004972",
+    "translations": {
+      "pt-BR": {
+        "title": "O Nascimento de Uma Nação",
+        "synopsis": "Diversos pontos da história norte-americana são repassados sob a história de dois irmãos, chamados Phil e Ted Stoneman, que acabam em lados opostos a uma família amiga, os Camerons, durante a Guerra Civil."
+      },
+      "en": {
+        "title": "The Birth of a Nation",
+        "synopsis": "Two families, abolitionist Northerners the Stonemans and Southern landowners the Camerons, intertwine. When Confederate colonel Ben Cameron is captured in battle, nurse Elsie Stoneman petitions for his pardon. In Reconstruction-era South Carolina, Cameron founds the Ku Klux Klan, battling Elsie's congressman father and his African-American protégé, Silas Lynch."
+      }
+    },
+    "synopsis": "Diversos pontos da história norte-americana são repassados sob a história de dois irmãos, chamados Phil e Ted Stoneman, que acabam em lados opostos a uma família amiga, os Camerons, durante a Guerra Civil.",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Estados Unidos"],
+        "genres": ["Drama", "História", "Guerra"]
+      },
+      "en": {
+        "countries": ["United States"],
+        "genres": ["Drama", "History", "War"]
+      }
+    },
+    "directors": ["D.W. Griffith"],
+    "countries": ["Estados Unidos"],
+    "genres": ["Drama", "História", "Guerra"],
+    "original_languages": ["en"]
+  },
+  {
+    "id": "PVCA-000745",
+    "slug": "the-hot-the-cool-and-the-vicious-1977",
+    "title": "The Hot, the Cool and the Vicious",
+    "year": 1977,
+    "copies": [
+      {
+        "id": "pvca-000745-archive",
+        "resolution": "480p",
+        "size_gib": 5.578329105861485,
+        "format": "MKV",
+        "audio_languages": ["zh"],
+        "subtitle_languages": ["pt-BR", "en"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000745-archive",
+    "poster": "/posters/tmdb-121483-25qXWK5fYEH5yuGLI5O5BVfbMiq.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/the-hot-the-cool-and-the-vicious-1977-480p",
+        "copy_id": "pvca-000745-archive"
+      }
+    ],
+    "selections": [],
+    "tmdb_id": 121483,
+    "added_at": "2026-12-22",
+    "original_title": "南拳北腿活閻王",
+    "release_date": "1977-01-27",
+    "runtime_minutes": 89,
+    "imdb_id": "tt0074647",
+    "translations": {
+      "pt-BR": {
+        "title": "Tempo de Vingança",
+        "synopsis": "Lu Tung Chun (Dorian Tan Tao Liang), conhecido como \"Pernas do Norte\" é o capitão responsável pela segurança da pacífica cidade de Black Stone. Ele está tentando prender Yuen Man San (Man Chung San), assassino e filho do milionário prefeito (George Wang) envolvido com negócios ilegais. Um dia, chegam a cidade um boxeador e uma garota. Aparentemente apenas dois forasteiros; e Pai Yu Ching (Don Wong), um temido criminoso e o maior lutador do sul do país, conhecido como \"Punhos do Sul\", recém saído da prisão. Lu Tung Chun acaba se envolvendo em constantes confrontos com esses misteriosos forasteiros, e em meio a revelações surpreendentes, ele terá que usar de todas suas habilidades e unir forças com quem menos imaginava para proteger a cidade e sua própria vida."
+      },
+      "en": {
+        "title": "The Hot, the Cool and the Vicious",
+        "synopsis": "The sleepy town of Black Stone erupts into martial turmoil when a counterfeiting ring, run by the mysterious golden-haired Mr. Lung, comes under the scrutiny of undercover agent Ching, a reformed assassin and expert of southern fist boxing."
+      }
+    },
+    "synopsis": "Lu Tung Chun (Dorian Tan Tao Liang), conhecido como \"Pernas do Norte\" é o capitão responsável pela segurança da pacífica cidade de Black Stone. Ele está tentando prender Yuen Man San (Man Chung San), assassino e filho do milionário prefeito (George Wang) envolvido com negócios ilegais. Um dia, chegam a cidade um boxeador e uma garota. Aparentemente apenas dois forasteiros; e Pai Yu Ching (Don Wong), um temido criminoso e o maior lutador do sul do país, conhecido como \"Punhos do Sul\", recém saído da prisão. Lu Tung Chun acaba se envolvendo em constantes confrontos com esses misteriosos forasteiros, e em meio a revelações surpreendentes, ele terá que usar de todas suas habilidades e unir forças com quem menos imaginava para proteger a cidade e sua própria vida.",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Taiwan"],
+        "genres": ["Ação"]
+      },
+      "en": {
+        "countries": ["Taiwan"],
+        "genres": ["Action"]
+      }
+    },
+    "directors": ["Lee Tso-Nam"],
+    "countries": ["Taiwan"],
+    "genres": ["Ação"],
+    "original_languages": ["zh"]
+  },
+  {
+    "id": "PVCA-000746",
+    "slug": "written-on-the-wind-1956",
+    "title": "Written on the Wind",
+    "year": 1956,
+    "copies": [
+      {
+        "id": "pvca-000746-archive",
+        "resolution": "1080p",
+        "size_gib": 25.45175996236503,
+        "format": "MKV",
+        "audio_languages": ["en"],
+        "subtitle_languages": ["pt-BR", "en"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000746-archive",
+    "poster": "/posters/tmdb-69605-paeBU70fHsFAOooWM5V35q562f2.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/written-on-the-wind-1956-1080p",
+        "copy_id": "pvca-000746-archive"
+      }
+    ],
+    "selections": ["Anos 1950"],
+    "tmdb_id": 69605,
+    "added_at": "2026-12-22",
+    "original_title": "Written on the Wind",
+    "release_date": "1956-10-04",
+    "runtime_minutes": 99,
+    "imdb_id": "tt0049966",
+    "translations": {
+      "pt-BR": {
+        "title": "Palavras ao Vento",
+        "synopsis": "Mitch Wayne e Kyle Hadley são amigos desde criança. A irmã de Kyle, Marylee, pretende se casar com Mitch. Mas este considera a jovem praticamente uma irmã e na verdade está apaioxonado por Lucy. O problema é que Kyle também está e é ele quem acaba se casando com Lucy, antes mesmo que Mitch pudesse expressar seus sentimentos. Kyle, antes um playboy e bebedor, com o tempo passa a ter mais responsabilidade. Mas então descobre que é estéril e mergulha com tudo na bebida. Marylee, movida pelo ódio de ter sido rejeitada, sugere ao irmão que Mitch e Lucy são amantes. E quando Lucy revela estar grávida, Kyle acusa o amigo Mitch de ser o pai."
+      },
+      "en": {
+        "title": "Written on the Wind",
+        "synopsis": "Mitch Wayne is a geologist working for the Hadleys, an oil-rich Texas family. While the patriarch, Jasper, works hard to establish the family business, his irresponsible son, Kyle, is an alcoholic playboy, and his daughter, Marylee, is the town tramp. Mitch harbors a secret love for Kyle's unsatisfied wife, Lucy -- a fact that leaves him exposed when the jealous Marylee accuses him of murder."
+      }
+    },
+    "synopsis": "Mitch Wayne e Kyle Hadley são amigos desde criança. A irmã de Kyle, Marylee, pretende se casar com Mitch. Mas este considera a jovem praticamente uma irmã e na verdade está apaioxonado por Lucy. O problema é que Kyle também está e é ele quem acaba se casando com Lucy, antes mesmo que Mitch pudesse expressar seus sentimentos. Kyle, antes um playboy e bebedor, com o tempo passa a ter mais responsabilidade. Mas então descobre que é estéril e mergulha com tudo na bebida. Marylee, movida pelo ódio de ter sido rejeitada, sugere ao irmão que Mitch e Lucy são amantes. E quando Lucy revela estar grávida, Kyle acusa o amigo Mitch de ser o pai.",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Estados Unidos"],
+        "genres": ["Drama", "Romance"]
+      },
+      "en": {
+        "countries": ["United States"],
+        "genres": ["Drama", "Romance"]
+      }
+    },
+    "directors": ["Douglas Sirk"],
+    "countries": ["Estados Unidos"],
+    "genres": ["Drama", "Romance"],
+    "original_languages": ["en"]
   }
 ]
