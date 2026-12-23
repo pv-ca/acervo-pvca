@@ -43688,5 +43688,62 @@
     "countries": ["Estados Unidos"],
     "genres": ["Drama", "Romance"],
     "original_languages": ["en"]
+  },
+  {
+    "id": "PVCA-000747",
+    "slug": "a-song-is-born-1948",
+    "title": "A Song Is Born",
+    "year": 1948,
+    "copies": [
+      {
+        "id": "pvca-000747-archive",
+        "resolution": "480p",
+        "size_gib": 6.446413766592741,
+        "format": "MKV",
+        "audio_languages": ["en"],
+        "subtitle_languages": ["pt-BR"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000747-archive",
+    "poster": "/posters/tmdb-17829-359aHe4z6WOhgcEAzE8E1mO0ErU.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/a-song-is-born-1948-480p",
+        "copy_id": "pvca-000747-archive"
+      }
+    ],
+    "selections": [],
+    "tmdb_id": 17829,
+    "added_at": "2026-12-23",
+    "original_title": "A Song Is Born",
+    "release_date": "1948-10-19",
+    "runtime_minutes": 113,
+    "imdb_id": "tt0040820",
+    "translations": {
+      "pt-BR": {
+        "title": "A Canção Prometida",
+        "synopsis": "Mel Swanson, namorada de um gangster, vai se esconder quando o namorado dela está sendo investigado pela polícia. Que lugar melhor para se esconder do que um instituto de pesquisa musical composto inteiramente por solteiros solitários? Ela acaba ficando mais do que esperava quando o chefe do Instituto, Professor Hobart Frisbee, começa a se apaixonar por ela."
+      },
+      "en": {
+        "title": "A Song Is Born",
+        "synopsis": "The story of seven scholars in search of an expert to teach them about swing music. They seem to have found the perfect candidate in winsome nightclub singer Honey Swanson. But Honey's gangster boyfriend doesn't want to give her up."
+      }
+    },
+    "synopsis": "Mel Swanson, namorada de um gangster, vai se esconder quando o namorado dela está sendo investigado pela polícia. Que lugar melhor para se esconder do que um instituto de pesquisa musical composto inteiramente por solteiros solitários? Ela acaba ficando mais do que esperava quando o chefe do Instituto, Professor Hobart Frisbee, começa a se apaixonar por ela.",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Estados Unidos"],
+        "genres": ["Comédia", "Música"]
+      },
+      "en": {
+        "countries": ["United States"],
+        "genres": ["Comedy", "Music"]
+      }
+    },
+    "directors": ["Howard Hawks"],
+    "countries": ["Estados Unidos"],
+    "genres": ["Comédia", "Música"],
+    "original_languages": ["en"]
   }
 ]
