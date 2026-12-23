@@ -43745,5 +43745,62 @@
     "countries": ["Estados Unidos"],
     "genres": ["Comédia", "Música"],
     "original_languages": ["en"]
+  },
+  {
+    "id": "PVCA-000748",
+    "slug": "land-of-the-pharaohs-1955",
+    "title": "Land of the Pharaohs",
+    "year": 1955,
+    "copies": [
+      {
+        "id": "pvca-000748-archive",
+        "resolution": "1080p",
+        "size_gib": 28.323715499602258,
+        "format": "MKV",
+        "audio_languages": ["en"],
+        "subtitle_languages": ["pt-BR", "en"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000748-archive",
+    "poster": "/posters/tmdb-42564-w8HoxU4qEZQs5QhN3f8kARSx4PU.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/land-of-the-pharaohs-1955-1080p",
+        "copy_id": "pvca-000748-archive"
+      }
+    ],
+    "selections": ["Anos 1950"],
+    "tmdb_id": 42564,
+    "added_at": "2026-12-23",
+    "original_title": "Land of the Pharaohs",
+    "release_date": "1955-07-24",
+    "runtime_minutes": 105,
+    "imdb_id": "tt0048283",
+    "translations": {
+      "pt-BR": {
+        "title": "Terra dos Faraós",
+        "synopsis": "No antigo Egito um faraó (Jack Hawkins), ao retornar de uma campanha vitoriosa, decide construir uma pirâmide, onde será enterrado juntamente com seu tesouro, que espera desfrutar em uma segunda vida. Para garantir que nada será roubado ele aprova a idéia de um arquiteto, que é seu prisioneiro, juntamente com seu povo. Eles fazem um acordo, que se o arquiteto construir esta magnífica pirâmide os cativos serão gradativamente libertados durante a construção. Porém a empreitada é demorada, assim o faraó cobra tributos dos territórios conquistados para poder erguer esta gigantesca pirâmide. A província de Cipros não envia nada a não ser uma bela princesa (Joan Collins), que seria o tributo. O faraó acaba se casando com ela, que se torna a segunda esposa. Entretanto, ao ver os tesouros do faraó, ela seduz o guarda do tesouro e arquiteta como poderá ser a nova rainha do Egito e ficar com todo aquele ouro."
+      },
+      "en": {
+        "title": "Land of the Pharaohs",
+        "synopsis": "A captured architect designs an ingenious plan to ensure the impregnability of the tomb of a self-absorbed Pharaoh, obsessed with the security of his next life."
+      }
+    },
+    "synopsis": "No antigo Egito um faraó (Jack Hawkins), ao retornar de uma campanha vitoriosa, decide construir uma pirâmide, onde será enterrado juntamente com seu tesouro, que espera desfrutar em uma segunda vida. Para garantir que nada será roubado ele aprova a idéia de um arquiteto, que é seu prisioneiro, juntamente com seu povo. Eles fazem um acordo, que se o arquiteto construir esta magnífica pirâmide os cativos serão gradativamente libertados durante a construção. Porém a empreitada é demorada, assim o faraó cobra tributos dos territórios conquistados para poder erguer esta gigantesca pirâmide. A província de Cipros não envia nada a não ser uma bela princesa (Joan Collins), que seria o tributo. O faraó acaba se casando com ela, que se torna a segunda esposa. Entretanto, ao ver os tesouros do faraó, ela seduz o guarda do tesouro e arquiteta como poderá ser a nova rainha do Egito e ficar com todo aquele ouro.",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Estados Unidos"],
+        "genres": ["Drama", "História"]
+      },
+      "en": {
+        "countries": ["United States"],
+        "genres": ["Drama", "History"]
+      }
+    },
+    "directors": ["Howard Hawks"],
+    "countries": ["Estados Unidos"],
+    "genres": ["Drama", "História"],
+    "original_languages": ["en"]
   }
 ]
