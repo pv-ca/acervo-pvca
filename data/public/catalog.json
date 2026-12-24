@@ -44161,5 +44161,170 @@
     "countries": ["Estados Unidos"],
     "genres": ["Comédia", "Drama"],
     "original_languages": ["en"]
+  },
+  {
+    "id": "PVCA-000755",
+    "slug": "the-big-sleep-1946",
+    "title": "The Big Sleep",
+    "year": 1946,
+    "copies": [
+      {
+        "id": "pvca-000755-archive",
+        "resolution": "1080p",
+        "size_gib": 24.19328209850937,
+        "format": "MKV",
+        "audio_languages": ["en"],
+        "subtitle_languages": [
+          "pt-BR",
+          "en",
+          "hr",
+          "cs",
+          "da",
+          "nl",
+          "fi",
+          "fr",
+          "de",
+          "el",
+          "he",
+          "hu",
+          "is",
+          "it",
+          "ja",
+          "no",
+          "pl",
+          "pt-PT",
+          "ru",
+          "es",
+          "sv",
+          "tr"
+        ]
+      }
+    ],
+    "catalog_copy_id": "pvca-000755-archive",
+    "poster": "/posters/tmdb-910-pZUBI77RMu652QmtWL9RBWF1uO6.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/the-big-sleep-1946-1080p",
+        "copy_id": "pvca-000755-archive"
+      }
+    ],
+    "selections": [],
+    "tmdb_id": 910,
+    "added_at": "2026-12-24",
+    "original_title": "The Big Sleep",
+    "release_date": "1946-08-22",
+    "runtime_minutes": 114,
+    "imdb_id": "tt0038355",
+    "translations": {
+      "pt-BR": {
+        "title": "À Beira do Abismo",
+        "synopsis": "\"À Beira do Abismo\" é uma história do detetive particular Philip Marlowe, que é contratado por um rico general para descobrir e impedir que sua filha mais nova, Carmen, seja chantageada por suas dívidas de jogo. As coisas quase imediatamente se desvendam e explodem, enquanto Marlowe se vê profundamente emaranhado numa teia de triângulos amorosos, chantagem, assassinato, jogo e crime organizado. Marlowe, com a ajuda da filha mais velha do General, Vivian, habilmente trama para libertar a família desta teia."
+      },
+      "en": {
+        "title": "The Big Sleep",
+        "synopsis": "Private Investigator Philip Marlowe is hired by wealthy General Sternwood regarding a matter involving his youngest daughter Carmen. Before the complex case is over, Marlowe sees murder, blackmail, deception, and what might be love."
+      }
+    },
+    "synopsis": "\"À Beira do Abismo\" é uma história do detetive particular Philip Marlowe, que é contratado por um rico general para descobrir e impedir que sua filha mais nova, Carmen, seja chantageada por suas dívidas de jogo. As coisas quase imediatamente se desvendam e explodem, enquanto Marlowe se vê profundamente emaranhado numa teia de triângulos amorosos, chantagem, assassinato, jogo e crime organizado. Marlowe, com a ajuda da filha mais velha do General, Vivian, habilmente trama para libertar a família desta teia.",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Estados Unidos"],
+        "genres": ["Mistério", "Crime", "Thriller"]
+      },
+      "en": {
+        "countries": ["United States"],
+        "genres": ["Mystery", "Crime", "Thriller"]
+      }
+    },
+    "directors": ["Howard Hawks"],
+    "countries": ["Estados Unidos"],
+    "genres": ["Mistério", "Crime", "Thriller"],
+    "original_languages": ["en"]
+  },
+  {
+    "id": "PVCA-000756",
+    "slug": "it-s-a-wonderful-life-1946",
+    "title": "It's a Wonderful Life",
+    "year": 1946,
+    "copies": [
+      {
+        "id": "pvca-000756-archive",
+        "resolution": "1080p",
+        "size_gib": 30.70172078628093,
+        "format": "MKV",
+        "audio_languages": ["en"],
+        "subtitle_languages": [
+          "pt-BR",
+          "en",
+          "ar",
+          "bg",
+          "hr",
+          "cs",
+          "da",
+          "nl",
+          "fi",
+          "fr",
+          "de",
+          "el",
+          "he",
+          "hu",
+          "is",
+          "it",
+          "ja",
+          "ko",
+          "no",
+          "pl",
+          "pt-PT",
+          "ro",
+          "sr",
+          "sl",
+          "es",
+          "sv",
+          "tr"
+        ]
+      }
+    ],
+    "catalog_copy_id": "pvca-000756-archive",
+    "poster": "/posters/tmdb-1585-mV3VcmMJN6Zwahj42dy9WwPUyRI.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/it-s-a-wonderful-life-1946-1080p",
+        "copy_id": "pvca-000756-archive"
+      }
+    ],
+    "selections": [],
+    "tmdb_id": 1585,
+    "added_at": "2026-12-24",
+    "original_title": "It's a Wonderful Life",
+    "release_date": "1946-12-20",
+    "runtime_minutes": 130,
+    "imdb_id": "tt0038650",
+    "translations": {
+      "pt-BR": {
+        "title": "A Felicidade Não Se Compra",
+        "synopsis": "Em Bedford Falls, no Natal, George Bailey, que sempre ajudou a todos, pensa em se suicidar saltando de uma ponte, em razão das maquinações de Henry Potter, o homem mais rico da região. Mas tantas pessoas oram por ele que Clarence, um anjo que espera há 220 anos para ganhar asas, é mandado à Terra para tentar fazer George mudar de ideia, mostrando sua importância para todos através de flashbacks."
+      },
+      "en": {
+        "title": "It's a Wonderful Life",
+        "synopsis": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin."
+      }
+    },
+    "synopsis": "Em Bedford Falls, no Natal, George Bailey, que sempre ajudou a todos, pensa em se suicidar saltando de uma ponte, em razão das maquinações de Henry Potter, o homem mais rico da região. Mas tantas pessoas oram por ele que Clarence, um anjo que espera há 220 anos para ganhar asas, é mandado à Terra para tentar fazer George mudar de ideia, mostrando sua importância para todos através de flashbacks.",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Estados Unidos"],
+        "genres": ["Drama", "Família", "Fantasia"]
+      },
+      "en": {
+        "countries": ["United States"],
+        "genres": ["Drama", "Family", "Fantasy"]
+      }
+    },
+    "directors": ["Frank Capra"],
+    "countries": ["Estados Unidos"],
+    "genres": ["Drama", "Família", "Fantasia"],
+    "original_languages": ["en"]
   }
 ]
