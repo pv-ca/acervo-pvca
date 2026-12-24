@@ -6456,10 +6456,27 @@
       {
         "id": "pvca-000112-archive",
         "resolution": "1080p",
-        "size_gib": 1.4364458359777927,
-        "format": "MP4/MOV",
-        "audio_languages": ["und"],
-        "subtitle_languages": []
+        "size_gib": 23.95452845003456,
+        "format": "MKV",
+        "audio_languages": ["en"],
+        "subtitle_languages": [
+          "pt-BR",
+          "en",
+          "hr",
+          "cs",
+          "da",
+          "nl",
+          "fi",
+          "el",
+          "hu",
+          "it",
+          "nob",
+          "pt-PT",
+          "ro",
+          "ru",
+          "es",
+          "sv"
+        ]
       }
     ],
     "catalog_copy_id": "pvca-000112-drive",
@@ -43801,6 +43818,348 @@
     "directors": ["Howard Hawks"],
     "countries": ["Estados Unidos"],
     "genres": ["Drama", "História"],
+    "original_languages": ["en"]
+  },
+  {
+    "id": "PVCA-000749",
+    "slug": "belle-toujours-2006",
+    "title": "Belle Toujours",
+    "year": 2006,
+    "copies": [
+      {
+        "id": "pvca-000749-archive",
+        "resolution": "1080p",
+        "size_gib": 17.326708558946848,
+        "format": "MKV",
+        "audio_languages": ["fr"],
+        "subtitle_languages": ["pt-BR", "en", "ja", "pt-PT"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000749-archive",
+    "poster": "/posters/tmdb-17367-fy7ajB92MUB50uq9LhSrk3lEFoq.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/belle-toujours-2006-1080p",
+        "copy_id": "pvca-000749-archive"
+      }
+    ],
+    "selections": [],
+    "tmdb_id": 17367,
+    "added_at": "2026-12-24",
+    "original_title": "Belle Toujours",
+    "release_date": "2006-09-08",
+    "runtime_minutes": 66,
+    "imdb_id": "tt0475224",
+    "translations": {
+      "pt-BR": {
+        "title": "Sempre Bela",
+        "synopsis": "Trinta e oito anos após os acontecimentos do clássico A Bela da Tarde de Luis Buñuel, Henri Husson pensa ter visto Séverine certa noite em um concerto. Ele a segue e a faz enfrentar seu passado, vingando-se lentamente dela."
+      },
+      "en": {
+        "title": "Belle Toujours",
+        "synopsis": "38 years after the events in the Luis Buñuel classic Belle de Jour, Henri Husson thinks he sees Séverine one night at a concert. He follows her and makes her face her past and then takes a slow revenge on her."
+      }
+    },
+    "synopsis": "Trinta e oito anos após os acontecimentos do clássico A Bela da Tarde de Luis Buñuel, Henri Husson pensa ter visto Séverine certa noite em um concerto. Ele a segue e a faz enfrentar seu passado, vingando-se lentamente dela.",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["França", "Portugal"],
+        "genres": ["Drama"]
+      },
+      "en": {
+        "countries": ["France", "Portugal"],
+        "genres": ["Drama"]
+      }
+    },
+    "directors": ["Manoel de Oliveira"],
+    "countries": ["França", "Portugal"],
+    "genres": ["Drama"],
+    "original_languages": ["fr"]
+  },
+  {
+    "id": "PVCA-000750",
+    "slug": "day-of-despair-1992",
+    "title": "Day of Despair",
+    "year": 1992,
+    "copies": [
+      {
+        "id": "pvca-000750-archive",
+        "resolution": "1080p",
+        "size_gib": 19.023582762107253,
+        "format": "MKV",
+        "audio_languages": ["pt"],
+        "subtitle_languages": ["pt-BR", "en", "ja"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000750-archive",
+    "poster": "/posters/tmdb-257896-rGfFWbjMuy5VJJEb2m0mrXtITp4.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/day-of-despair-1992-1080p",
+        "copy_id": "pvca-000750-archive"
+      }
+    ],
+    "selections": [],
+    "tmdb_id": 257896,
+    "added_at": "2026-12-24",
+    "translations": {
+      "pt-BR": {
+        "title": "O Dia do Desespero",
+        "synopsis": "Retrato dos últimos dias de vida do escritor português Camilo Castelo Branco."
+      },
+      "en": {
+        "title": "Day of Despair",
+        "synopsis": "Portrait of the last days of the life of Portuguese writer Camilo Castelo Branco."
+      }
+    },
+    "synopsis": "Retrato dos últimos dias de vida do escritor português Camilo Castelo Branco.",
+    "original_title": "O Dia do Desespero",
+    "release_date": "1992-10-30",
+    "runtime_minutes": 75,
+    "imdb_id": "tt0104099",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Portugal", "França"],
+        "genres": ["Drama"]
+      },
+      "en": {
+        "countries": ["Portugal", "France"],
+        "genres": ["Drama"]
+      }
+    },
+    "directors": ["Manoel de Oliveira"],
+    "countries": ["Portugal", "França"],
+    "genres": ["Drama"],
+    "original_languages": ["pt"]
+  },
+  {
+    "id": "PVCA-000751",
+    "slug": "eyes-of-the-spider-1998",
+    "title": "Eyes of the Spider",
+    "year": 1998,
+    "copies": [
+      {
+        "id": "pvca-000751-archive",
+        "resolution": "1080p",
+        "size_gib": 7.090604183264077,
+        "format": "MKV",
+        "audio_languages": ["ja"],
+        "subtitle_languages": ["pt-BR", "en", "ru"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000751-archive",
+    "poster": "/posters/tmdb-66061-3vtuv2H9cwsHkTac9RofRDFNHCO.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/eyes-of-the-spider-1998-1080p",
+        "copy_id": "pvca-000751-archive"
+      }
+    ],
+    "selections": [],
+    "tmdb_id": 66061,
+    "added_at": "2026-12-24",
+    "translations": {
+      "pt-BR": {
+        "title": "Os Olhos da Aranha",
+        "synopsis": "Depois de vingar a filha assassinada, Nijima perde a razão de viver e passa os dias no vazio. Um dia, reencontra Iwamatsu, um antigo colega de escola, que o convida para o negócio de matar por encomenda. Ao começar nesse trabalho, Nijima se sente cada vez mais tragado pelo mundo da violência. Mas logo se vê obrigado a tomar uma decisão grave."
+      },
+      "en": {
+        "title": "Eyes of the Spider",
+        "synopsis": "After killing the man he believes murdered his daughter, a white-collar worker returns to his mundane life, until he's approached by a man offering a mysterious job opportunity."
+      }
+    },
+    "synopsis": "Depois de vingar a filha assassinada, Nijima perde a razão de viver e passa os dias no vazio. Um dia, reencontra Iwamatsu, um antigo colega de escola, que o convida para o negócio de matar por encomenda. Ao começar nesse trabalho, Nijima se sente cada vez mais tragado pelo mundo da violência. Mas logo se vê obrigado a tomar uma decisão grave.",
+    "original_title": "蜘蛛の瞳",
+    "release_date": "1998-04-11",
+    "runtime_minutes": 83,
+    "imdb_id": "tt0241644",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Japão"],
+        "genres": ["Crime", "Drama"]
+      },
+      "en": {
+        "countries": ["Japan"],
+        "genres": ["Crime", "Drama"]
+      }
+    },
+    "directors": ["Kiyoshi Kurosawa"],
+    "countries": ["Japão"],
+    "genres": ["Crime", "Drama"],
+    "original_languages": ["ja"]
+  },
+  {
+    "id": "PVCA-000752",
+    "slug": "the-moon-has-risen-1955",
+    "title": "The Moon Has Risen",
+    "year": 1955,
+    "copies": [
+      {
+        "id": "pvca-000752-archive",
+        "resolution": "1080p",
+        "size_gib": 19.754555847495794,
+        "format": "MKV",
+        "audio_languages": ["ja"],
+        "subtitle_languages": ["pt-BR", "en", "fr"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000752-archive",
+    "poster": "/posters/tmdb-256663-avCzwbmELbziZREXzWjzIODM2e5.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/the-moon-has-risen-1955-1080p",
+        "copy_id": "pvca-000752-archive"
+      }
+    ],
+    "selections": ["Anos 1950"],
+    "tmdb_id": 256663,
+    "added_at": "2026-12-24",
+    "translations": {
+      "pt-BR": {
+        "title": "A Lua Nasceu",
+        "synopsis": "A mãe morreu, e as três irmãs da família Asai vivem com o pai. Aos seus dias tranquilos chega em visita um amigo do falecido marido da mais velha, trazendo seu melhor amigo. Ao perceber que a irmã do meio e ele se sentem cada vez mais atraídos um pelo outro, a caçula arma um plano para uni-los."
+      },
+      "en": {
+        "title": "The Moon Has Risen",
+        "synopsis": "Mokichi Asai is a widowed father living in Nara with three daughters—Chizuru, Ayako, and Setsuko. The youngest, Setsuko, plays matchmaker for her older sisters, leading to humorous and awkward romantic entanglements."
+      }
+    },
+    "synopsis": "A mãe morreu, e as três irmãs da família Asai vivem com o pai. Aos seus dias tranquilos chega em visita um amigo do falecido marido da mais velha, trazendo seu melhor amigo. Ao perceber que a irmã do meio e ele se sentem cada vez mais atraídos um pelo outro, a caçula arma um plano para uni-los.",
+    "original_title": "月は上りぬ",
+    "release_date": "1955-01-08",
+    "runtime_minutes": 102,
+    "imdb_id": "tt0417214",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Japão"],
+        "genres": ["Drama", "Romance", "Comédia"]
+      },
+      "en": {
+        "countries": ["Japan"],
+        "genres": ["Drama", "Romance", "Comedy"]
+      }
+    },
+    "directors": ["Kinuyo Tanaka"],
+    "countries": ["Japão"],
+    "genres": ["Drama", "Romance", "Comédia"],
+    "original_languages": ["ja"]
+  },
+  {
+    "id": "PVCA-000753",
+    "slug": "stranger-on-horseback-1955",
+    "title": "Stranger on Horseback",
+    "year": 1955,
+    "copies": [
+      {
+        "id": "pvca-000753-archive",
+        "resolution": "1080p",
+        "size_gib": 13.26538117788732,
+        "format": "MKV",
+        "audio_languages": ["en"],
+        "subtitle_languages": ["pt-BR"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000753-archive",
+    "poster": "/posters/tmdb-109376-iGAoa3WRi0ZPEYBqeclV9zSR7My.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/stranger-on-horseback-1955-1080p",
+        "copy_id": "pvca-000753-archive"
+      }
+    ],
+    "selections": ["Anos 1950", "Jacques Tourneur"],
+    "tmdb_id": 109376,
+    "added_at": "2026-12-24",
+    "translations": {
+      "pt-BR": {
+        "title": "O Cavaleiro Misterioso",
+        "synopsis": "No Velho Oeste, um juiz itinerante tenta levar à justiça um suspeito de assassinato e, com isso, entra em choque com o pai do rapaz, um rico barão do gado."
+      },
+      "en": {
+        "title": "Stranger on Horseback",
+        "synopsis": "A circuit judge in the old west attempts to bring a suspected killer to justice. The judge runs afoul of the killer's rich cattle baron father in the process."
+      }
+    },
+    "synopsis": "No Velho Oeste, um juiz itinerante tenta levar à justiça um suspeito de assassinato e, com isso, entra em choque com o pai do rapaz, um rico barão do gado.",
+    "original_title": "Stranger on Horseback",
+    "release_date": "1955-03-22",
+    "runtime_minutes": 66,
+    "imdb_id": "tt0048666",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Estados Unidos"],
+        "genres": ["Faroeste"]
+      },
+      "en": {
+        "countries": ["United States"],
+        "genres": ["Western"]
+      }
+    },
+    "directors": ["Jacques Tourneur"],
+    "countries": ["Estados Unidos"],
+    "genres": ["Faroeste"],
+    "original_languages": ["en"]
+  },
+  {
+    "id": "PVCA-000754",
+    "slug": "susan-slept-here-1954",
+    "title": "Susan Slept Here",
+    "year": 1954,
+    "copies": [
+      {
+        "id": "pvca-000754-archive",
+        "resolution": "1080p",
+        "size_gib": 25.195244329981506,
+        "format": "MKV",
+        "audio_languages": ["en"],
+        "subtitle_languages": ["pt-BR", "en"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000754-archive",
+    "poster": "/posters/tmdb-50356-gdS7eU6DPxeWwdcW1B5R1o7mtX0.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/susan-slept-here-1954-1080p",
+        "copy_id": "pvca-000754-archive"
+      }
+    ],
+    "selections": ["Anos 1950"],
+    "tmdb_id": 50356,
+    "added_at": "2026-12-24",
+    "translations": {
+      "pt-BR": {
+        "title": "Romance de Minha Vida",
+        "synopsis": "Na véspera de Natal, o roteirista Mark Christopher, em pleno bloqueio criativo, e seu faz-tudo Virgil recebem a visita inesperada do sargento Maizel. Sabendo que Mark escreve um roteiro sobre delinquência juvenil, o sargento lhe traz a jovem Susan: ela pode servir de inspiração e, assim, não passa as festas no reformatório."
+      },
+      "en": {
+        "title": "Susan Slept Here",
+        "synopsis": "On Christmas Eve, suffering from a case of writer's block, screenwriter Mark Christopher and his gofer Virgil get an unexpected visit from Sergeant Maizel. Knowing Christopher is working on a juvenile delinquent script, the sergeant brings by delinquent Susan thinking she will inspire Christopher while providing a place for her to spend the holidays outside of juvenile hall."
+      }
+    },
+    "synopsis": "Na véspera de Natal, o roteirista Mark Christopher, em pleno bloqueio criativo, e seu faz-tudo Virgil recebem a visita inesperada do sargento Maizel. Sabendo que Mark escreve um roteiro sobre delinquência juvenil, o sargento lhe traz a jovem Susan: ela pode servir de inspiração e, assim, não passa as festas no reformatório.",
+    "original_title": "Susan Slept Here",
+    "release_date": "1954-07-28",
+    "runtime_minutes": 98,
+    "imdb_id": "tt0047550",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Estados Unidos"],
+        "genres": ["Comédia", "Drama"]
+      },
+      "en": {
+        "countries": ["United States"],
+        "genres": ["Comedy", "Drama"]
+      }
+    },
+    "directors": ["Frank Tashlin"],
+    "countries": ["Estados Unidos"],
+    "genres": ["Comédia", "Drama"],
     "original_languages": ["en"]
   }
 ]
