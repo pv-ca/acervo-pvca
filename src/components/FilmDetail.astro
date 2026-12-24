@@ -1,6 +1,6 @@
 ---
 import Poster from "./Poster.astro";
-import { getI18n } from "../lib/i18n";
+import { getI18n, localizeFilm } from "../lib/i18n";
 import { copyAccessGroups, copyAccessHeading, formatGiB } from "../lib/catalog";
 import { selections } from "../data/selections";
 import type { CatalogPreviewFilm } from "../data/catalog-preview";
@@ -24,6 +24,10 @@ const romanizedTitle =
   film.romanizedTitle !== film.originalTitle
     ? film.romanizedTitle
     : null;
+// The Stories image carries the original title; one in another script goes
+// below the English title.
+const storyOriginal = film.originalTitle || film.title;
+const otherScript = /(?!\p{Script=Latin})\p{L}/u.test(storyOriginal);
 const facts = [
   [t("Direção"), film.director],
   [t("Ano"), String(film.year)],
@@ -208,6 +212,33 @@ const memberSelections = selections.filter((selection) =>
               <path d="M8 11H6a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6a2 2 0 0 0-2-2h-2" />
             </svg>
           </button>
+          {film.poster && (
+            <button
+              type="button"
+              class="archive-action"
+              data-story={`${film.slug}-stories.jpg`}
+              data-title={
+                otherScript ? localizeFilm(film, "en").title : storyOriginal
+              }
+              data-original-title={otherScript ? storyOriginal : undefined}
+              data-on-label={t("NO")}
+              data-error-label={t("Não foi possível gerar a imagem")}
+            >
+              <span>{t("Imagem para Stories")}</span>
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                aria-hidden="true"
+              >
+                <rect x="6" y="2.5" width="12" height="19" rx="2.5" />
+                <path d="M12 9v6M9 12h6" />
+              </svg>
+            </button>
+          )}
           <p class="share-feedback" aria-live="polite" hidden></p>
           <input
             class="share-url"
@@ -246,6 +277,46 @@ const memberSelections = selections.filter((selection) =>
   </div>
 </main>
 <script>
+  import { storyImage } from "../lib/story-image";
+
+  const story = document.querySelector<HTMLButtonElement>("[data-story]");
+  story?.addEventListener("click", async () => {
+    const poster =
+      document.querySelector<HTMLImageElement>(".detail-poster img")!;
+    const feedback = document.querySelector<HTMLElement>(".share-feedback")!;
+    feedback.hidden = true;
+    feedback.textContent = "";
+    document.querySelector<HTMLInputElement>(".share-url")!.hidden = true;
+    story.disabled = true;
+    try {
+      const { story: name = "", title = "", originalTitle } = story.dataset;
+      const { onLabel = "" } = story.dataset;
+      const file = new File(
+        [await storyImage(poster, title, originalTitle, onLabel)],
+        name,
+        {
+          type: "image/jpeg",
+        }
+      );
+      if (navigator.canShare?.({ files: [file] }))
+        await navigator.share({ files: [file] });
+      else {
+        const link = document.createElement("a");
+        link.href = URL.createObjectURL(file);
+        link.download = name;
+        link.click();
+        setTimeout(() => URL.revokeObjectURL(link.href), 60_000);
+      }
+    } catch (error) {
+      if (!(error instanceof Error && error.name === "AbortError")) {
+        feedback.textContent = story.dataset.errorLabel ?? "";
+        feedback.hidden = false;
+      }
+    } finally {
+      story.disabled = false;
+    }
+  });
+
   const share = document.querySelector<HTMLButtonElement>("[data-share]");
   share?.addEventListener("click", async () => {
     const url =

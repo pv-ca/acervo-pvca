@@ -157,3 +157,88 @@ test("share copies the canonical locale URL and offers a manual fallback", async
   await expect(page.locator(".share-url")).toHaveValue(canonical);
   await expect(page.locator(".share-url")).toBeFocused();
 });
+
+test("story button downloads a 9:16 image, or shares it where files can be shared", async ({
+  page,
+}) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(navigator, "canShare", {
+      configurable: true,
+      value: undefined,
+    });
+  });
+  await page.goto("filmes/lawrence-of-arabia-1962/");
+  const button = page.locator("[data-story]");
+  await expect(button).toHaveText("Imagem para Stories");
+  // The page title is translated; the card carries the original one.
+  await expect(page.locator("h1")).toHaveText("Lawrence da Arábia");
+  await expect(button).toHaveAttribute("data-title", "Lawrence of Arabia");
+  const downloading = page.waitForEvent("download");
+  await button.click();
+  const download = await downloading;
+  expect(download.suggestedFilename()).toBe(
+    "lawrence-of-arabia-1962-stories.jpg"
+  );
+  await page.evaluate(() => {
+    Object.defineProperty(navigator, "canShare", { value: () => true });
+    Object.defineProperty(navigator, "share", {
+      value: async ({ files }: { files: File[] }) => {
+        const image = await createImageBitmap(files[0]);
+        document.documentElement.dataset.shared = `${files[0].type} ${image.width}x${image.height}`;
+      },
+    });
+  });
+  await button.click();
+  await expect(page.locator("html")).toHaveAttribute(
+    "data-shared",
+    "image/jpeg 1080x1920"
+  );
+  await expect(page.locator(".share-feedback")).toBeHidden();
+});
+
+test("cancelling the story share is silent and a failure shows a message", async ({
+  page,
+}) => {
+  await page.goto("en/filmes/claro-1975/");
+  const button = page.locator("[data-story]");
+  const feedback = page.locator(".share-feedback");
+  const shareRejects = (name: string) =>
+    page.evaluate((name) => {
+      const define = (key: string, value: unknown) =>
+        Object.defineProperty(navigator, key, { configurable: true, value });
+      define("canShare", () => true);
+      define("share", async () => {
+        document.documentElement.dataset.rejected = name;
+        throw new DOMException("", name);
+      });
+    }, name);
+  await expect(button).toHaveText("Image for Stories");
+  for (const name of ["DataError", "AbortError"]) {
+    await shareRejects(name);
+    await button.click();
+    await expect(page.locator("html")).toHaveAttribute("data-rejected", name);
+    await expect(button).toBeEnabled();
+    if (name === "AbortError") await expect(feedback).toBeHidden();
+    else await expect(feedback).toHaveText("Could not create the image");
+  }
+});
+
+test("story image puts the English title above an original in another script", async ({
+  page,
+}) => {
+  const button = page.locator("[data-story]");
+  for (const [slug, title, original] of [
+    ["infernal-affairs-2002", "Infernal Affairs", "無間道"],
+    [
+      "tetsuo-ii-body-hammer-1992",
+      "Tetsuo II: Body Hammer",
+      "鉄男II BODY HAMMER",
+    ],
+  ]) {
+    await page.goto(`filmes/${slug}/`);
+    await expect(button).toHaveAttribute("data-title", title);
+    await expect(button).toHaveAttribute("data-original-title", original);
+  }
+  await page.goto("filmes/lawrence-of-arabia-1962/");
+  await expect(button).not.toHaveAttribute("data-original-title");
+});
