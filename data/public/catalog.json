@@ -44326,5 +44326,101 @@
     "countries": ["Estados Unidos"],
     "genres": ["Drama", "Família", "Fantasia"],
     "original_languages": ["en"]
+  },
+  {
+    "id": "PVCA-000757",
+    "slug": "the-way-we-were-1973",
+    "title": "The Way We Were",
+    "year": 1973,
+    "copies": [
+      {
+        "id": "pvca-000757-archive",
+        "resolution": "2160p",
+        "size_gib": 52.69631265383214,
+        "format": "MKV",
+        "audio_languages": ["en", "zxx"],
+        "subtitle_languages": [
+          "pt-BR",
+          "en",
+          "ar",
+          "zh",
+          "cs",
+          "da",
+          "nl",
+          "fi",
+          "fr",
+          "de",
+          "el",
+          "he",
+          "hi",
+          "hu",
+          "it",
+          "ja",
+          "ko",
+          "no",
+          "pl",
+          "pt-PT",
+          "ru",
+          "es",
+          "sv",
+          "th",
+          "tr"
+        ]
+      },
+      {
+        "id": "pvca-000757-drive",
+        "resolution": "1080p",
+        "size_gib": 13.2934136018157,
+        "format": "MKV",
+        "audio_languages": ["en", "zxx"],
+        "subtitle_languages": ["pt-BR", "en", "pt-PT"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000757-archive",
+    "poster": "/posters/tmdb-10236-p2R8CjUEsjJ3hYi5omQXK24Nyj2.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/the-way-we-were-1973-2160p",
+        "copy_id": "pvca-000757-archive"
+      },
+      {
+        "provider": "google_drive",
+        "url": "https://drive.google.com/drive/folders/1GO00DmKnjFWnRWYCbrehb8eMbPqdanj4",
+        "copy_id": "pvca-000757-drive"
+      }
+    ],
+    "selections": [],
+    "tmdb_id": 10236,
+    "added_at": "2026-12-28",
+    "original_title": "The Way We Were",
+    "release_date": "1973-10-17",
+    "runtime_minutes": 118,
+    "imdb_id": "tt0070903",
+    "translations": {
+      "pt-BR": {
+        "title": "Nosso Amor de Ontem",
+        "synopsis": "Em 1937, Katie Morosky, uma judia comunista, desperta a atenção de Hubbell Gardiner, um protestante de uma rica família, em virtude de ser uma pacifista convicta. Cada um segue seu caminho, ele se dedicando a escrever e ela trabalhando em uma rádio. Quase oito anos depois os dois se encontram por acaso em Nova York, quando Katie vê Hubbell, que cochila em uma boate. Provavelmente por serem bem diferentes e os opostos se atraem os dois se apaixonam. Porém Katie sente-se pouco à vontade com os amigos de Gardiner, sendo que quando algo não a agrada, o que acontece freqüentemente, é motivo para um acalorado protesto. Após discussões e o fracasso do primeiro livro de Hubbell, eles vão para Hollywood, onde Gardiner escreverá o roteiro de um filme para J.J., um amigo de Hubbell que se tornou produtor."
+      },
+      "en": {
+        "title": "The Way We Were",
+        "synopsis": "Opposites attract when, during their college days, Katie Morosky, a politically active Jew, meets Hubbell Gardiner, a feckless WASP. Years later, in the wake of World War II, they meet once again and, despite their obvious differences, attempt to make their love for each other work."
+      }
+    },
+    "synopsis": "Em 1937, Katie Morosky, uma judia comunista, desperta a atenção de Hubbell Gardiner, um protestante de uma rica família, em virtude de ser uma pacifista convicta. Cada um segue seu caminho, ele se dedicando a escrever e ela trabalhando em uma rádio. Quase oito anos depois os dois se encontram por acaso em Nova York, quando Katie vê Hubbell, que cochila em uma boate. Provavelmente por serem bem diferentes e os opostos se atraem os dois se apaixonam. Porém Katie sente-se pouco à vontade com os amigos de Gardiner, sendo que quando algo não a agrada, o que acontece freqüentemente, é motivo para um acalorado protesto. Após discussões e o fracasso do primeiro livro de Hubbell, eles vão para Hollywood, onde Gardiner escreverá o roteiro de um filme para J.J., um amigo de Hubbell que se tornou produtor.",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Estados Unidos"],
+        "genres": ["Drama", "Romance"]
+      },
+      "en": {
+        "countries": ["United States"],
+        "genres": ["Drama", "Romance"]
+      }
+    },
+    "directors": ["Sydney Pollack"],
+    "countries": ["Estados Unidos"],
+    "genres": ["Drama", "Romance"],
+    "original_languages": ["en"]
   }
 ]
