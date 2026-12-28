@@ -44422,5 +44422,62 @@
     "countries": ["Estados Unidos"],
     "genres": ["Drama", "Romance"],
     "original_languages": ["en"]
+  },
+  {
+    "id": "PVCA-000758",
+    "slug": "happiness-1965",
+    "title": "Happiness",
+    "year": 1965,
+    "copies": [
+      {
+        "id": "pvca-000758-drive",
+        "resolution": "1080p",
+        "size_gib": 14.154371284879744,
+        "format": "MKV",
+        "audio_languages": ["fr"],
+        "subtitle_languages": ["pt-BR", "en", "ro"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000758-drive",
+    "poster": "/posters/tmdb-53023-3Rhe6oVPGCmghZ0M0iqiJkNJu7d.jpg",
+    "external_links": [
+      {
+        "provider": "google_drive",
+        "url": "https://drive.google.com/drive/folders/1vE2KS3GLIWpQ4E5nL_U9nOnxSvzSMvPd",
+        "copy_id": "pvca-000758-drive"
+      }
+    ],
+    "selections": [],
+    "tmdb_id": 53023,
+    "added_at": "2026-12-28",
+    "original_title": "Le Bonheur",
+    "release_date": "1965-02-10",
+    "runtime_minutes": 81,
+    "imdb_id": "tt0058985",
+    "translations": {
+      "pt-BR": {
+        "title": "As Duas Faces da Felicidade",
+        "synopsis": "Um carpinteiro ama sua mulher, seus filhos e a natureza. Em seguida, ele encontra uma outra mulher, funcionária dos correios, que adiciona felicidade à sua felicidade. Sempre apaixonado por sua mulher, ele não quer se privar, nem se esconder, nem mentir."
+      },
+      "en": {
+        "title": "Happiness",
+        "synopsis": "Though married to the good-natured, beautiful Thérèse, young husband and father François finds himself falling unquestioningly into an affair with an attractive postal worker."
+      }
+    },
+    "synopsis": "Um carpinteiro ama sua mulher, seus filhos e a natureza. Em seguida, ele encontra uma outra mulher, funcionária dos correios, que adiciona felicidade à sua felicidade. Sempre apaixonado por sua mulher, ele não quer se privar, nem se esconder, nem mentir.",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["França"],
+        "genres": ["Drama", "Romance"]
+      },
+      "en": {
+        "countries": ["France"],
+        "genres": ["Drama", "Romance"]
+      }
+    },
+    "directors": ["Agnès Varda"],
+    "countries": ["França"],
+    "genres": ["Drama", "Romance"],
+    "original_languages": ["fr"]
   }
 ]
