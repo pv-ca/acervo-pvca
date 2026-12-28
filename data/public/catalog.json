@@ -44593,5 +44593,62 @@
     "countries": ["Alemanha"],
     "genres": ["Documentário"],
     "original_languages": ["de"]
+  },
+  {
+    "id": "PVCA-000761",
+    "slug": "3-godfathers-1948",
+    "title": "3 Godfathers",
+    "year": 1948,
+    "copies": [
+      {
+        "id": "pvca-000761-drive",
+        "resolution": "1080p",
+        "size_gib": 26.429227829910815,
+        "format": "MKV",
+        "audio_languages": ["en"],
+        "subtitle_languages": ["pt-BR", "en", "de"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000761-drive",
+    "poster": "/posters/tmdb-29244-dsVrYIpK2Rcgsr5QrfjBQWee5JE.jpg",
+    "external_links": [
+      {
+        "provider": "google_drive",
+        "url": "https://drive.google.com/drive/folders/1myAPv0i6JIgZ2AvMr7VXqqQZU-Cdzyzx",
+        "copy_id": "pvca-000761-drive"
+      }
+    ],
+    "selections": ["John Ford"],
+    "tmdb_id": 29244,
+    "added_at": "2026-12-28",
+    "original_title": "3 Godfathers",
+    "release_date": "1948-12-31",
+    "runtime_minutes": 106,
+    "imdb_id": "tt0040064",
+    "translations": {
+      "pt-BR": {
+        "title": "O Céu Mandou Alguém",
+        "synopsis": "Após assaltarem um banco do Arizona, três bandidos fogem, perseguidos pelo xerife Buck Sweet. Ali encontram uma mulher moribunda, prestes a dar a luz numa carroça abandonada. Mesmo correndo o risco de perder a liberdade, o trio honra sua promessa de salvar o bebê decidindo atravessar o deserto até a cidade de Nova Jerusalém."
+      },
+      "en": {
+        "title": "3 Godfathers",
+        "synopsis": "Three outlaws on the run discover a dying woman and her baby. They swear to bring the infant to safety across the desert, even at the risk of their own lives."
+      }
+    },
+    "synopsis": "Após assaltarem um banco do Arizona, três bandidos fogem, perseguidos pelo xerife Buck Sweet. Ali encontram uma mulher moribunda, prestes a dar a luz numa carroça abandonada. Mesmo correndo o risco de perder a liberdade, o trio honra sua promessa de salvar o bebê decidindo atravessar o deserto até a cidade de Nova Jerusalém.",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Estados Unidos"],
+        "genres": ["Faroeste"]
+      },
+      "en": {
+        "countries": ["United States"],
+        "genres": ["Western"]
+      }
+    },
+    "directors": ["John Ford"],
+    "countries": ["Estados Unidos"],
+    "genres": ["Faroeste"],
+    "original_languages": ["en"]
   }
 ]
