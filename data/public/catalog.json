@@ -44479,5 +44479,119 @@
     "countries": ["França"],
     "genres": ["Drama", "Romance"],
     "original_languages": ["fr"]
+  },
+  {
+    "id": "PVCA-000759",
+    "slug": "chizuko-s-younger-sister-1991",
+    "title": "Chizuko's Younger Sister",
+    "year": 1991,
+    "copies": [
+      {
+        "id": "pvca-000759-archive",
+        "resolution": "1080p",
+        "size_gib": 36.00364790298045,
+        "format": "MKV",
+        "audio_languages": ["ja"],
+        "subtitle_languages": ["pt-BR", "en"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000759-archive",
+    "poster": "/posters/tmdb-178736-rNRFrlIKB2e7aQ2X79ZPFZ8Pmax.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/chizuko-s-younger-sister-1991-1080p",
+        "copy_id": "pvca-000759-archive"
+      }
+    ],
+    "selections": [],
+    "tmdb_id": 178736,
+    "added_at": "2026-12-28",
+    "original_title": "ふたり",
+    "release_date": "1991-05-10",
+    "runtime_minutes": 150,
+    "imdb_id": "tt0101930",
+    "translations": {
+      "pt-BR": {
+        "title": "Futari",
+        "synopsis": "Futari conta a história de duas irmãs: uma delas a filha perfeita, a outra desajeitada e lerda. Um dia, a irmã perfeita morre e volta como um fantasma para guiar sua irmã mais nova."
+      },
+      "en": {
+        "title": "Chizuko's Younger Sister",
+        "synopsis": "The Kitao family is coping with the loss of the eldest daughter, Chizuko, who was killed in a freak accident the year prior. When the other daughter Mika is suddenly in a dangerous situation, Chizuko returns as a ghost to save her; reunited with her sister, Mika begins spending time with Chizuko again."
+      }
+    },
+    "synopsis": "Futari conta a história de duas irmãs: uma delas a filha perfeita, a outra desajeitada e lerda. Um dia, a irmã perfeita morre e volta como um fantasma para guiar sua irmã mais nova.",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Japão"],
+        "genres": ["Drama", "Fantasia"]
+      },
+      "en": {
+        "countries": ["Japan"],
+        "genres": ["Drama", "Fantasy"]
+      }
+    },
+    "directors": ["Nobuhiko Obayashi"],
+    "countries": ["Japão"],
+    "genres": ["Drama", "Fantasia"],
+    "original_languages": ["ja"]
+  },
+  {
+    "id": "PVCA-000760",
+    "slug": "the-great-ecstasy-of-woodcarver-steiner-1974",
+    "title": "The Great Ecstasy of Woodcarver Steiner",
+    "year": 1974,
+    "copies": [
+      {
+        "id": "pvca-000760-archive",
+        "resolution": "1080p",
+        "size_gib": 10.044177546165884,
+        "format": "MKV",
+        "audio_languages": ["de"],
+        "subtitle_languages": ["pt-BR", "en"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000760-archive",
+    "poster": "/posters/tmdb-46595-he7rn9rVFkaNFgsawS0KEMHX5DU.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/the-great-ecstasy-of-woodcarver-steiner-1974-1080p",
+        "copy_id": "pvca-000760-archive"
+      }
+    ],
+    "selections": [],
+    "tmdb_id": 46595,
+    "added_at": "2026-12-28",
+    "translations": {
+      "pt-BR": {
+        "title": "O Grande Êxtase do Entalhador Steiner",
+        "synopsis": "Estudo da psicologia de um campeão de voo de esqui, o suíço Walter Steiner, cujo ofício em tempo integral é a marcenaria."
+      },
+      "en": {
+        "title": "The Great Ecstasy of Woodcarver Steiner",
+        "synopsis": "A study of the psychology of a champion ski-flyer, whose full-time occupation is carpentry."
+      }
+    },
+    "synopsis": "Estudo da psicologia de um campeão de voo de esqui, o suíço Walter Steiner, cujo ofício em tempo integral é a marcenaria.",
+    "original_title": "Die große Ekstase des Bildschnitzers Steiner",
+    "release_date": "1974-01-01",
+    "runtime_minutes": 45,
+    "imdb_id": "tt0070136",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Alemanha"],
+        "genres": ["Documentário"]
+      },
+      "en": {
+        "countries": ["Germany"],
+        "genres": ["Documentary"]
+      }
+    },
+    "directors": ["Werner Herzog"],
+    "countries": ["Alemanha"],
+    "genres": ["Documentário"],
+    "original_languages": ["de"]
   }
 ]
