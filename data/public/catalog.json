@@ -45189,5 +45189,74 @@
     "countries": ["Estados Unidos"],
     "genres": ["Comédia"],
     "original_languages": ["en"]
+  },
+  {
+    "id": "PVCA-000771",
+    "slug": "rio-lobo-1970",
+    "title": "Rio Lobo",
+    "year": 1970,
+    "copies": [
+      {
+        "id": "pvca-000771-archive",
+        "resolution": "1080p",
+        "size_gib": 25.41805186867714,
+        "format": "MKV",
+        "audio_languages": ["en"],
+        "subtitle_languages": [
+          "pt-BR",
+          "en",
+          "da",
+          "nl",
+          "fi",
+          "fr",
+          "de",
+          "ja",
+          "no",
+          "es",
+          "sv"
+        ]
+      }
+    ],
+    "catalog_copy_id": "pvca-000771-archive",
+    "poster": "/posters/tmdb-26593-2vlpjEE5GxJr7CiURQ4e2DWybkw.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/rio-lobo-1970-1080p",
+        "copy_id": "pvca-000771-archive"
+      }
+    ],
+    "selections": [],
+    "tmdb_id": 26593,
+    "added_at": "2026-12-29",
+    "original_title": "Rio Lobo",
+    "release_date": "1970-04-01",
+    "runtime_minutes": 115,
+    "imdb_id": "tt0066301",
+    "translations": {
+      "pt-BR": {
+        "title": "Rio Lobo",
+        "synopsis": "Durante a Guerra de Secessão, coronel sai no encalço de dois traidores e é aprisionado pelos soldados sulistas que dele se servem para atravessar as linhas inimigas. Terminada a guerra, ele encontra os dois homens em Rio Lobo aterrorizando os habitantes da cidade."
+      },
+      "en": {
+        "title": "Rio Lobo",
+        "synopsis": "After the Civil War, a former Union colonel searches for the two traitors whose perfidy led to the loss of a close friend."
+      }
+    },
+    "synopsis": "Durante a Guerra de Secessão, coronel sai no encalço de dois traidores e é aprisionado pelos soldados sulistas que dele se servem para atravessar as linhas inimigas. Terminada a guerra, ele encontra os dois homens em Rio Lobo aterrorizando os habitantes da cidade.",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Estados Unidos"],
+        "genres": ["Faroeste"]
+      },
+      "en": {
+        "countries": ["United States"],
+        "genres": ["Western"]
+      }
+    },
+    "directors": ["Howard Hawks"],
+    "countries": ["Estados Unidos"],
+    "genres": ["Faroeste"],
+    "original_languages": ["en"]
   }
 ]
