@@ -45005,5 +45005,176 @@
     "countries": ["Estados Unidos"],
     "genres": ["Comédia", "Romance"],
     "original_languages": ["en"]
+  },
+  {
+    "id": "PVCA-000768",
+    "slug": "forever-a-woman-1955",
+    "title": "Forever a Woman",
+    "year": 1955,
+    "copies": [
+      {
+        "id": "pvca-000768-archive",
+        "resolution": "1080p",
+        "size_gib": 20.658504928462207,
+        "format": "MKV",
+        "audio_languages": ["ja"],
+        "subtitle_languages": ["pt-BR", "en", "fr"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000768-archive",
+    "poster": "/posters/tmdb-256662-nbJ9BLB09a0IqCuHqo34iQSzYKr.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/forever-a-woman-1955-1080p",
+        "copy_id": "pvca-000768-archive"
+      }
+    ],
+    "selections": ["Anos 1950"],
+    "tmdb_id": 256662,
+    "added_at": "2026-12-29",
+    "original_title": "乳房よ永遠なれ",
+    "release_date": "1955-11-23",
+    "runtime_minutes": 109,
+    "imdb_id": "tt0259248",
+    "translations": {
+      "pt-BR": {
+        "title": "Para Sempre Mulher",
+        "synopsis": "Fumiko, mãe de dois filhos e esposa de um homem infiel, compartilha sua vida familiar com sua vocação de poeta em ascensão. O início de sua bem-sucedida carreira literária coincide com o divórcio e o diagnóstico de câncer de mama. No último estágio de sua vida, ela conhece um jovem jornalista de Tóquio que deseja escrever uma história sobre sua vida."
+      },
+      "en": {
+        "title": "Forever a Woman",
+        "synopsis": "Fumiko, mother of two and wife to an unfaithful man, shares her family life with her budding vocation as a poet. The beginning of her successful literary career coincides with her divorce and her breast cancer diagnosis. In her final stages, Fumiko meets a young journalist from Tokyo who wants to write a story on her experiences."
+      }
+    },
+    "synopsis": "Fumiko, mãe de dois filhos e esposa de um homem infiel, compartilha sua vida familiar com sua vocação de poeta em ascensão. O início de sua bem-sucedida carreira literária coincide com o divórcio e o diagnóstico de câncer de mama. No último estágio de sua vida, ela conhece um jovem jornalista de Tóquio que deseja escrever uma história sobre sua vida.",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Japão"],
+        "genres": ["Drama", "Romance", "História"]
+      },
+      "en": {
+        "countries": ["Japan"],
+        "genres": ["Drama", "Romance", "History"]
+      }
+    },
+    "directors": ["Kinuyo Tanaka"],
+    "countries": ["Japão"],
+    "genres": ["Drama", "Romance", "História"],
+    "original_languages": ["ja"]
+  },
+  {
+    "id": "PVCA-000769",
+    "slug": "gebo-and-the-shadow-2012",
+    "title": "Gebo and the Shadow",
+    "year": 2012,
+    "copies": [
+      {
+        "id": "pvca-000769-archive",
+        "resolution": "1080p",
+        "size_gib": 23.63773770816624,
+        "format": "MKV",
+        "audio_languages": ["fr"],
+        "subtitle_languages": ["pt-BR"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000769-archive",
+    "poster": "/posters/tmdb-110401-4ETfgtAuJPFwPF1FFCuLb3yF4ny.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/gebo-and-the-shadow-2012-1080p",
+        "copy_id": "pvca-000769-archive"
+      }
+    ],
+    "selections": [],
+    "tmdb_id": 110401,
+    "added_at": "2026-12-29",
+    "translations": {
+      "pt-BR": {
+        "title": "O Gebo e a Sombra",
+        "synopsis": "Apesar da idade e do cansaço, Gebo continua trabalhando como contador para sustentar a família. Ele vive com a mulher, Doroteia, e a nora, Sofia, mas é a ausência do filho, João, que ocupa os pensamentos de todos. Gebo parece esconder alguma coisa sobre ele, sobretudo de Doroteia, que vive na espera apaixonada do filho. Sofia também aguarda a volta do marido, ao mesmo tempo que a teme. De repente, João reaparece, e tudo muda."
+      },
+      "en": {
+        "title": "Gebo and the Shadow",
+        "synopsis": "Despite his age and general weariness, Gebo keeps on working as an accountant to provide for his family. He lives with his wife, Doroteia, and his daughter-in-law, Sofia, but it is the absence of João, son and husband, that worries them.Gebo seems to be hiding something, especially to Doroteia, who is anxiously waiting to see her son again. Sofia is also waiting for her husband to come home, and yet she fears him. All of a sudden, João arrives and everything changes.﻿"
+      }
+    },
+    "synopsis": "Apesar da idade e do cansaço, Gebo continua trabalhando como contador para sustentar a família. Ele vive com a mulher, Doroteia, e a nora, Sofia, mas é a ausência do filho, João, que ocupa os pensamentos de todos. Gebo parece esconder alguma coisa sobre ele, sobretudo de Doroteia, que vive na espera apaixonada do filho. Sofia também aguarda a volta do marido, ao mesmo tempo que a teme. De repente, João reaparece, e tudo muda.",
+    "original_title": "Gebo et l'ombre",
+    "release_date": "2012-09-10",
+    "runtime_minutes": 95,
+    "imdb_id": "tt2006802",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Portugal", "França"],
+        "genres": ["Drama"]
+      },
+      "en": {
+        "countries": ["Portugal", "France"],
+        "genres": ["Drama"]
+      }
+    },
+    "directors": ["Manoel de Oliveira"],
+    "countries": ["Portugal", "França"],
+    "genres": ["Drama"],
+    "original_languages": ["fr"]
+  },
+  {
+    "id": "PVCA-000770",
+    "slug": "the-geisha-boy-1958",
+    "title": "The Geisha Boy",
+    "year": 1958,
+    "copies": [
+      {
+        "id": "pvca-000770-archive",
+        "resolution": "1080p",
+        "size_gib": 19.065735511481762,
+        "format": "MKV",
+        "audio_languages": ["en"],
+        "subtitle_languages": ["pt-BR"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000770-archive",
+    "poster": "/posters/tmdb-37610-gwrF83IOrcyZwR0liJtQtd6djSt.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/the-geisha-boy-1958-1080p",
+        "copy_id": "pvca-000770-archive"
+      }
+    ],
+    "selections": ["Anos 1950"],
+    "tmdb_id": 37610,
+    "added_at": "2026-12-29",
+    "original_title": "The Geisha Boy",
+    "release_date": "1958-11-02",
+    "runtime_minutes": 98,
+    "imdb_id": "tt0051649",
+    "translations": {
+      "pt-BR": {
+        "title": "O Rei dos Mágicos",
+        "synopsis": "O Grande Wooley (Lewis) é um mágico desajeitado que, sem emprego e dinheiro, aceita uma oferta do Governo e das Forças Armadas norte-americanas de viajar ao Japão com o objetivo de entreter as tropas de soldados que lá estão para combater na guerra. Sofrendo com as diferenças culturais entre EUA e Japão e arrumando diversas confusões com militares e com outros artistas, Wooley não é levado à sério por ninguém. Até que Matsuo, um tristonho garotinho japonês, se encanta com o mágico e inicia uma bela e pura relação."
+      },
+      "en": {
+        "title": "The Geisha Boy",
+        "synopsis": "Gilbert Wooley is a second-rate magician who is sent to entertain the troops in the pacific. During his time in Japan he becomes attached to a little orphan boy."
+      }
+    },
+    "synopsis": "O Grande Wooley (Lewis) é um mágico desajeitado que, sem emprego e dinheiro, aceita uma oferta do Governo e das Forças Armadas norte-americanas de viajar ao Japão com o objetivo de entreter as tropas de soldados que lá estão para combater na guerra. Sofrendo com as diferenças culturais entre EUA e Japão e arrumando diversas confusões com militares e com outros artistas, Wooley não é levado à sério por ninguém. Até que Matsuo, um tristonho garotinho japonês, se encanta com o mágico e inicia uma bela e pura relação.",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Estados Unidos"],
+        "genres": ["Comédia"]
+      },
+      "en": {
+        "countries": ["United States"],
+        "genres": ["Comedy"]
+      }
+    },
+    "directors": ["Frank Tashlin"],
+    "countries": ["Estados Unidos"],
+    "genres": ["Comédia"],
+    "original_languages": ["en"]
   }
 ]
