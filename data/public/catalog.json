@@ -44650,5 +44650,360 @@
     "countries": ["Estados Unidos"],
     "genres": ["Faroeste"],
     "original_languages": ["en"]
+  },
+  {
+    "id": "PVCA-000762",
+    "slug": "intolerance-love-s-struggle-throughout-the-ages-1916",
+    "title": "Intolerance: Love's Struggle Throughout the Ages",
+    "year": 1916,
+    "copies": [
+      {
+        "id": "pvca-000762-archive",
+        "resolution": "1080p",
+        "size_gib": 34.56589519139379,
+        "format": "MKV",
+        "audio_languages": ["zxx"],
+        "subtitle_languages": ["pt-BR"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000762-archive",
+    "poster": "/posters/tmdb-3059-mnjifw19X094HvG80CN7nyMSRsD.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/intolerance-love-s-struggle-throughout-the-ages-1916-1080p",
+        "copy_id": "pvca-000762-archive"
+      }
+    ],
+    "selections": [],
+    "tmdb_id": 3059,
+    "added_at": "2026-12-29",
+    "original_title": "Intolerance: Love's Struggle Throughout the Ages",
+    "release_date": "1916-09-05",
+    "runtime_minutes": 197,
+    "imdb_id": "tt0006864",
+    "translations": {
+      "pt-BR": {
+        "title": "Intolerância",
+        "synopsis": "A intolerância vista e analisada em quatro diferentes estágios da História: na Babilônia, onde uma garota vê-se entre o ódio religioso, levando uma cidade à ruína; na Judeia, onde os hipócritas condenam Jesus Cristo; na Paris de 1572, no Massacre da Noite de São Bartolomeu; e, finalmente, na América, onde reformadores acabam com a vida de um jovem casal."
+      },
+      "en": {
+        "title": "Intolerance: Love's Struggle Throughout the Ages",
+        "synopsis": "The story of a poor young woman, separated by prejudice from her husband and baby, is interwoven with tales of intolerance from throughout history."
+      }
+    },
+    "synopsis": "A intolerância vista e analisada em quatro diferentes estágios da História: na Babilônia, onde uma garota vê-se entre o ódio religioso, levando uma cidade à ruína; na Judeia, onde os hipócritas condenam Jesus Cristo; na Paris de 1572, no Massacre da Noite de São Bartolomeu; e, finalmente, na América, onde reformadores acabam com a vida de um jovem casal.",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Estados Unidos"],
+        "genres": ["Drama", "História"]
+      },
+      "en": {
+        "countries": ["United States"],
+        "genres": ["Drama", "History"]
+      }
+    },
+    "directors": ["D.W. Griffith"],
+    "countries": ["Estados Unidos"],
+    "genres": ["Drama", "História"],
+    "original_languages": ["en"]
+  },
+  {
+    "id": "PVCA-000763",
+    "slug": "the-general-1926",
+    "title": "The General",
+    "year": 1926,
+    "copies": [
+      {
+        "id": "pvca-000763-archive",
+        "resolution": "2160p",
+        "size_gib": 54.20041066315025,
+        "format": "MKV",
+        "audio_languages": ["zxx", "en"],
+        "subtitle_languages": ["pt-BR"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000763-archive",
+    "poster": "/posters/tmdb-961-4NmV1Wei4LxT2lpjViCAScgCZLq.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/the-general-1926-2160p",
+        "copy_id": "pvca-000763-archive"
+      }
+    ],
+    "selections": [],
+    "tmdb_id": 961,
+    "added_at": "2026-12-29",
+    "original_title": "The General",
+    "release_date": "1926-12-25",
+    "runtime_minutes": 79,
+    "imdb_id": "tt0017925",
+    "translations": {
+      "pt-BR": {
+        "title": "A General",
+        "synopsis": "Johnnie Gray é apaixonado por sua locomotiva chamada General, e também por Annabelle Lee. Durante a Guerra da Secessão, General e Annabelle são raptadas por espiões da União e Johnnie tentará salvá-las em uma aventura através da ferrovia."
+      },
+      "en": {
+        "title": "The General",
+        "synopsis": "During America’s Civil War, Union spies steal engineer Johnnie Gray's beloved locomotive, 'The General'—with Johnnie's lady love aboard an attached boxcar—and he single-handedly must do all in his power to both get The General back and to rescue Annabelle."
+      }
+    },
+    "synopsis": "Johnnie Gray é apaixonado por sua locomotiva chamada General, e também por Annabelle Lee. Durante a Guerra da Secessão, General e Annabelle são raptadas por espiões da União e Johnnie tentará salvá-las em uma aventura através da ferrovia.",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Estados Unidos"],
+        "genres": ["Comédia", "Guerra", "Romance", "Ação", "Aventura"]
+      },
+      "en": {
+        "countries": ["United States"],
+        "genres": ["Comedy", "War", "Romance", "Action", "Adventure"]
+      }
+    },
+    "directors": ["Clyde Bruckman", "Buster Keaton"],
+    "countries": ["Estados Unidos"],
+    "genres": ["Comédia", "Guerra", "Romance", "Ação", "Aventura"],
+    "original_languages": ["en"]
+  },
+  {
+    "id": "PVCA-000764",
+    "slug": "artists-and-models-1955",
+    "title": "Artists and Models",
+    "year": 1955,
+    "copies": [
+      {
+        "id": "pvca-000764-archive",
+        "resolution": "1080p",
+        "size_gib": 15.579418835230172,
+        "format": "MKV",
+        "audio_languages": ["en"],
+        "subtitle_languages": ["pt-BR", "en"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000764-archive",
+    "poster": "/posters/tmdb-43317-hKP3lBDj320ruxQ9JepgyEglNad.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/artists-and-models-1955-1080p",
+        "copy_id": "pvca-000764-archive"
+      }
+    ],
+    "selections": ["Anos 1950"],
+    "tmdb_id": 43317,
+    "added_at": "2026-12-29",
+    "original_title": "Artists and Models",
+    "release_date": "1955-11-07",
+    "runtime_minutes": 109,
+    "imdb_id": "tt0047840",
+    "translations": {
+      "pt-BR": {
+        "title": "Artistas e Modelos",
+        "synopsis": "Um cartunista desempregado sente-se incomodado quando toda noite seu companheiro de quarto sonha histórias das revistas em quadrinhos que lê avidamente, até descobrir que o seu amigo sonha aventuras que nunca foram publicadas e que tem enorme aceitação perante o público."
+      },
+      "en": {
+        "title": "Artists and Models",
+        "synopsis": "A struggling painter begins taking inspiration from the dreams of his friend and roommate, a comic book fan who narrates an adventure story while he sleeps, but unbeknownst to the latter, the artist of his favorite comic book lives in the same building as they do with the model for her drawings."
+      }
+    },
+    "synopsis": "Um cartunista desempregado sente-se incomodado quando toda noite seu companheiro de quarto sonha histórias das revistas em quadrinhos que lê avidamente, até descobrir que o seu amigo sonha aventuras que nunca foram publicadas e que tem enorme aceitação perante o público.",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Estados Unidos"],
+        "genres": ["Comédia"]
+      },
+      "en": {
+        "countries": ["United States"],
+        "genres": ["Comedy"]
+      }
+    },
+    "directors": ["Frank Tashlin"],
+    "countries": ["Estados Unidos"],
+    "genres": ["Comédia"],
+    "original_languages": ["en"]
+  },
+  {
+    "id": "PVCA-000765",
+    "slug": "rock-a-bye-baby-1958",
+    "title": "Rock-a-Bye Baby",
+    "year": 1958,
+    "copies": [
+      {
+        "id": "pvca-000765-archive",
+        "resolution": "1080p",
+        "size_gib": 19.273050864227116,
+        "format": "MKV",
+        "audio_languages": ["en"],
+        "subtitle_languages": ["pt-BR", "en"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000765-archive",
+    "poster": "/posters/tmdb-42581-30CbwmPTZqzoEq6kiaOG9aQMXPH.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/rock-a-bye-baby-1958-1080p",
+        "copy_id": "pvca-000765-archive"
+      }
+    ],
+    "selections": ["Anos 1950"],
+    "tmdb_id": 42581,
+    "added_at": "2026-12-29",
+    "translations": {
+      "pt-BR": {
+        "title": "Bancando a Ama-Seca",
+        "synopsis": "Clayton Poole (Jerry Lewis) mora em uma pequena cidade chamada Midvale e ainda é apaixonado por Carla Naples (Marilyn Maxwell), uma moça da cidade que se tornou uma grande estrela do cinema. Quando Carla engravida, seu empresário lhe diz que um filho pode arruinar sua carreira. Com medo das consequências e responsabilidades da maternidade, a atriz pede ajuda a Clayton e ele, ingenuamente, acaba aceitando cuidar dos trigêmeos de Carla. Clayton será obrigado fazer alguns sacrifícios se quiser ficar com a guarda das crianças."
+      },
+      "en": {
+        "title": "Rock-a-Bye Baby",
+        "synopsis": "An average television repairman must care for the newborn triplets of his former hometown sweetheart—now a famous movie star—so her career will not suffer."
+      }
+    },
+    "synopsis": "Clayton Poole (Jerry Lewis) mora em uma pequena cidade chamada Midvale e ainda é apaixonado por Carla Naples (Marilyn Maxwell), uma moça da cidade que se tornou uma grande estrela do cinema. Quando Carla engravida, seu empresário lhe diz que um filho pode arruinar sua carreira. Com medo das consequências e responsabilidades da maternidade, a atriz pede ajuda a Clayton e ele, ingenuamente, acaba aceitando cuidar dos trigêmeos de Carla. Clayton será obrigado fazer alguns sacrifícios se quiser ficar com a guarda das crianças.",
+    "original_title": "Rock-a-Bye Baby",
+    "release_date": "1958-07-23",
+    "runtime_minutes": 101,
+    "imdb_id": "tt0052141",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Estados Unidos"],
+        "genres": ["Comédia"]
+      },
+      "en": {
+        "countries": ["United States"],
+        "genres": ["Comedy"]
+      }
+    },
+    "directors": ["Frank Tashlin"],
+    "countries": ["Estados Unidos"],
+    "genres": ["Comédia"],
+    "original_languages": ["en"]
+  },
+  {
+    "id": "PVCA-000766",
+    "slug": "7-men-from-now-1956",
+    "title": "7 Men from Now",
+    "year": 1956,
+    "copies": [
+      {
+        "id": "pvca-000766-archive",
+        "resolution": "1080p",
+        "size_gib": 16.51442196406424,
+        "format": "MKV",
+        "audio_languages": ["en"],
+        "subtitle_languages": ["pt-BR", "ja"]
+      }
+    ],
+    "catalog_copy_id": "pvca-000766-archive",
+    "poster": "/posters/tmdb-26502-6TaR01ueFRVvqYxBETBmWJJt9Kv.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/7-men-from-now-1956-1080p",
+        "copy_id": "pvca-000766-archive"
+      }
+    ],
+    "selections": ["Anos 1950"],
+    "tmdb_id": 26502,
+    "added_at": "2026-12-29",
+    "original_title": "7 Men from Now",
+    "release_date": "1956-07-24",
+    "runtime_minutes": 78,
+    "imdb_id": "tt0049743",
+    "translations": {
+      "pt-BR": {
+        "title": "7 Homens Sem Destino",
+        "synopsis": "Um ex-xerife, assombrado pela perda da esposa em um assalto ao Wells Fargo, parte em busca dos sete homens responsáveis pela morte dela. Ao longo do caminho, ele auxilia um casal que viaja de Kansas City para a Califórnia, no oeste, e é forçado a lidar com outro ex-bandido que ele já havia mandado para a prisão."
+      },
+      "en": {
+        "title": "7 Men from Now",
+        "synopsis": "Former sheriff Ben Stride, haunted by the loss of his wife in a Wells Fargo robbery, hunts for the seven men responsible for her death – along the way, encountering a couple heading west for California, and an outlaw he once arrested."
+      }
+    },
+    "synopsis": "Um ex-xerife, assombrado pela perda da esposa em um assalto ao Wells Fargo, parte em busca dos sete homens responsáveis pela morte dela. Ao longo do caminho, ele auxilia um casal que viaja de Kansas City para a Califórnia, no oeste, e é forçado a lidar com outro ex-bandido que ele já havia mandado para a prisão.",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Estados Unidos"],
+        "genres": ["Faroeste"]
+      },
+      "en": {
+        "countries": ["United States"],
+        "genres": ["Western"]
+      }
+    },
+    "directors": ["Budd Boetticher"],
+    "countries": ["Estados Unidos"],
+    "genres": ["Faroeste"],
+    "original_languages": ["en"]
+  },
+  {
+    "id": "PVCA-000767",
+    "slug": "will-success-spoil-rock-hunter-1957",
+    "title": "Will Success Spoil Rock Hunter?",
+    "year": 1957,
+    "copies": [
+      {
+        "id": "pvca-000767-archive",
+        "resolution": "1080p",
+        "size_gib": 20.379491969943047,
+        "format": "MKV",
+        "audio_languages": ["en"],
+        "subtitle_languages": [
+          "pt-BR",
+          "en",
+          "da",
+          "nl",
+          "fi",
+          "fr",
+          "de",
+          "it",
+          "no",
+          "pt-PT",
+          "es",
+          "sv"
+        ]
+      }
+    ],
+    "catalog_copy_id": "pvca-000767-archive",
+    "poster": "/posters/tmdb-37124-x4PpbH37GU7Z7Xx5fLvCEGKiGXZ.jpg",
+    "external_links": [
+      {
+        "provider": "internet_archive",
+        "url": "https://archive.org/details/will-success-spoil-rock-hunter-1957-1080p",
+        "copy_id": "pvca-000767-archive"
+      }
+    ],
+    "selections": ["Anos 1950"],
+    "tmdb_id": 37124,
+    "added_at": "2026-12-29",
+    "original_title": "Will Success Spoil Rock Hunter?",
+    "release_date": "1957-07-29",
+    "runtime_minutes": 93,
+    "imdb_id": "tt0051196",
+    "translations": {
+      "pt-BR": {
+        "title": "O Grande Sucesso de Rock Hunter",
+        "synopsis": "Para salvar sua carreira, um publicitário quer que uma celebridade endosse um batom, mas, em troca, ela quer que ele finja ser seu amante."
+      },
+      "en": {
+        "title": "Will Success Spoil Rock Hunter?",
+        "synopsis": "To save his career, an ad man wants a sex symbol to endorse a lipstick but in exchange, she wants him to pretend to be her lover."
+      }
+    },
+    "synopsis": "Para salvar sua carreira, um publicitário quer que uma celebridade endosse um batom, mas, em troca, ela quer que ele finja ser seu amante.",
+    "localized_metadata": {
+      "pt-BR": {
+        "countries": ["Estados Unidos"],
+        "genres": ["Comédia", "Romance"]
+      },
+      "en": {
+        "countries": ["United States"],
+        "genres": ["Comedy", "Romance"]
+      }
+    },
+    "directors": ["Frank Tashlin"],
+    "countries": ["Estados Unidos"],
+    "genres": ["Comédia", "Romance"],
+    "original_languages": ["en"]
   }
 ]
